@@ -12,6 +12,25 @@ I turn messy operational systems into products: build farms, GitOps workflows, M
 
 ---
 
+## Start here
+
+Each project has a live site with a demo. Pick one and try it.
+
+| Project | What it does | Site |
+|---|---|---|
+| [Joltrin](https://joltrinhq.com) | Keeps secrets out of agent context and blocks risky actions until you approve them. | [joltrinhq.com](https://joltrinhq.com) |
+| [devops-mcp](https://github.com/gerardrecinto/devops-mcp) | Lets any MCP client read Kubernetes, Jenkins, AWS, Azure, GCP and more, read-only. | [site](https://gerardrecinto.github.io/devops-mcp/) |
+| [macos-fleet-matrix](https://github.com/gerardrecinto/macos-fleet-matrix) | Reference design and simulator for ephemeral Apple Silicon CI runners. | [site](https://gerardrecinto.github.io/macos-fleet-matrix/) |
+| [proofgate](https://github.com/gerardrecinto/proofgate) | Shows what an access policy change does before it ships. | [site](https://gerardrecinto.github.io/proofgate/) |
+| [harness-doctor](https://github.com/gerardrecinto/harness-doctor) | Lints Harness pipelines for secrets, unpinned images and unapproved prod deploys. | [site](https://gerardrecinto.github.io/harness-doctor/) |
+| [agent-guardrails](https://github.com/gerardrecinto/agent-guardrails) | A Claude Code hook that blocks destructive commands and tells the agent what to do instead. | [site](https://gerardrecinto.github.io/agent-guardrails/) |
+| [apk-gate](https://github.com/gerardrecinto/apk-gate) | Fails the build before a bad APK ships. | [site](https://gerardrecinto.github.io/apk-gate/) |
+| [xctriage](https://github.com/gerardrecinto/xctriage) | CI failure analysis for xcodebuild and xcresult. | [site](https://gerardrecinto.github.io/xctriage/) |
+
+Want to help? Every repo has an open [good first issue](https://github.com/search?q=user%3Agerardrecinto+label%3A%22good+first+issue%22+state%3Aopen&type=issues): run the README on a clean machine and tell me where it stalls.
+
+---
+
 ## What I Build
 
 | Product Direction | Repos | Why It Matters |
