@@ -1,82 +1,102 @@
-# Gerard Recinto
+<div align="center">
 
-![Gerard Recinto platform engineering banner](docs/assets/profile-banner.svg)
+# Gerard Louis Recinto
 
-Senior Software Engineer building CI/CD systems, cloud platform tooling, and AI-assisted developer infrastructure.
+**Senior DevOps and platform engineer. Co-founder of [Joltrin](https://joltrinhq.com).**
 
-I turn messy operational systems into products: build farms, GitOps workflows, MCP servers, artifact platforms, and automation that saves time, money, and incident response effort.
+I build the pipelines, cloud infrastructure and Kubernetes platforms other engineers ship on.
+Now I'm building the same habit for AI agents: check the step before it runs, and say what to do first.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-gerardrecinto-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/gerardrecinto)
-[![Email](https://img.shields.io/badge/Email-gerardrecinto%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:gerardrecinto@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-gerardrecinto-181717?logo=github&logoColor=white)](https://github.com/gerardrecinto)
+[![Portfolio](https://img.shields.io/badge/Portfolio-joltrinhq.com%2Fabout-0b7285?style=for-the-badge)](https://joltrinhq.com/about/)
+[![Joltrin](https://img.shields.io/badge/Joltrin-open%20source-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SharedCode/joltrin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gerardrecinto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gerardrecinto)
+[![Credly](https://img.shields.io/badge/Credly-badges-ff6b00?style=for-the-badge)](https://www.credly.com/users/gerard-louis-recinto/badges/credly)
+
+San Diego, California &nbsp;|&nbsp; B.S. Mathematics and Computer Science, UC San Diego &nbsp;|&nbsp; AWS Certified Solutions Architect Associate
+
+</div>
 
 ---
 
-## What I Build
+## What I'm building: Joltrin
 
-| Product Direction | Repos | Why It Matters |
+Joltrin blocks a risky AI agent step, like dropping a database, until the steps before it are recorded, and tells the agent what to do first. Open source under the MIT license, and you can try the barrier in your browser first.
+
+I co-founded it with Gerardo Recinto and have written about 445 commits. The parts agents and clusters talk to:
+
+| Piece | What it does |
+|---|---|
+| **MCP server** | Exposes the verification engine to agents over the Model Context Protocol. One-line install, prebuilt binaries on every release, structured errors on blocked requests. |
+| **A2A agent and bridge** | An Agent2Agent endpoint over the same engine, plus an MCP-to-A2A bridge with tests and setup docs. |
+| **Kubernetes admission gate** | A validating webhook, standard library only. The API server refuses a delete until the steps before it are recorded for that trace. cert-manager manifests, Prometheus counters, audit log, signed and scanned image. |
+| **Clients and examples** | A LangGraph agent over MCP that recovers from a block, and a Rust client for the gate command. |
+| **Delivery** | Race, coverage and staticcheck gates, release pipeline, site deploy and rollback. |
+
+The commit history is public, so every row can be checked: [SharedCode/joltrin](https://github.com/SharedCode/joltrin).
+
+---
+
+## Day job
+
+**Senior Engineer, DevOps and Platform Engineering at Qualcomm** (Oct 2022 to present, at Qualcomm since Mar 2021). AWS infrastructure and production reliability for Qualcomm Device Cloud, AI Hub and public AI APIs on Kubernetes, EKS and Terraform.
+
+| Result | How |
+|---|---|
+| **475+ Jenkins pipelines** across 10 product lines and 5 regions | Shared Jenkins libraries used by 100+ developers |
+| **CI build: 6h 59m to about 15 min** | Git LFS to Artifactory, plus a Python 3 multiprocessing script |
+| **Release: 2 hours to 5 minutes, MTTR: 30 minutes to 2 minutes** | Deployment gates and automated rollback |
+| **9 PB moved to Glacier Deep Archive, about $26M a year saved** | S3 lifecycle change. Figure reported by our AWS technical account manager |
+
+Qualcomm Impact Award, June 2023. These come from my professional work. They are not Joltrin customer results, and no employer or vendor endorses Joltrin.
+
+---
+
+## Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=flat-square&logo=apachegroovy&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+
+AI agents: Model Context Protocol, Agent2Agent, guardrails that gate risky steps. Cloud and Kubernetes: admission control, cert-manager, Prometheus, network policy, Kyverno image checks on AKS, kind cluster tests. Delivery: signed and scanned container images, Cloudflare deploys with rollback, Playwright tests in three browsers.
+
+---
+
+## Selected work
+
+Public repos with CI. Each README says what it does and how to run it.
+
+| Project | What it is | Stack |
 |---|---|---|
-| AI for DevOps | [devops-mcp](https://github.com/gerardrecinto/devops-mcp), [devopsledger](https://github.com/gerardrecinto/devopsledger) | Give engineers natural-language access to CI, cloud, GitOps, incidents, risk, approvals, and rollback context. |
-| CI/CD Platform Engineering | [platform-toolkit](https://github.com/gerardrecinto/platform-toolkit), [groovylibrary](https://github.com/gerardrecinto/groovylibrary) | Reusable pipeline engines, Jenkins shared libraries, artifact workflows, and failure triage patterns. |
-| Enterprise Infrastructure | [Terraform](https://github.com/gerardrecinto/Terraform), [azure-infrastructure](https://github.com/gerardrecinto/azure-infrastructure), [argocd-gitops](https://github.com/gerardrecinto/argocd-gitops) | Practical IaC and GitOps examples for Kubernetes, cloud landing zones, and multi-cluster delivery. |
-| AI Consumer Apps | [singing-coach-ai](https://github.com/gerardrecinto/singing-coach-ai), [singing-coach-ios](https://github.com/gerardrecinto/singing-coach-ios), [robo-trainer-mcp](https://github.com/gerardrecinto/robo-trainer-mcp) | Audio, training, and coaching products that can become paid apps or API-backed services. |
+| [**Joltrin**](https://github.com/SharedCode/joltrin) | MCP and A2A servers, Kubernetes admission gate, release pipeline | Go, Rust, Kubernetes |
+| [**saas-governance-kit**](https://gerardrecinto.github.io/saas-governance-kit/) | SCIM 2.0 server, SAML and OIDC validators, Slack and GitHub audit clients, SOC 2 evidence report | Python, Terraform, GitHub Actions |
+| [**airgap-platform-kit**](https://gerardrecinto.github.io/airgap-platform-kit/) | Puppet and Hiera baseline aligned to a STIG subset, hardened Helm chart, checksum-verified image bundles | Puppet, Helm, Ansible, RKE2 |
+| [**ai-delivery-observability-kit**](https://gerardrecinto.github.io/ai-delivery-observability-kit/) | Multi-tenant OpenTelemetry config, per-tenant cost and quota code, canary promote or rollback gate | OpenTelemetry, Prometheus, Argo Rollouts |
+| [**terraform-infra-blueprints**](https://github.com/gerardrecinto/terraform-infra-blueprints) | Terraform modules validated in CI with fmt, validate and Trivy | Terraform, GitHub Actions |
+| [**robo-trainer-mcp**](https://github.com/gerardrecinto/robo-trainer-mcp) | MCP server for workout profiles and plans, validated tool inputs. Not medical advice | Python, MCP |
+| [**proofgate**](https://github.com/gerardrecinto/proofgate) | Semantic diff and invariant proofs for access policy changes | Ruby, Rust, Go, WebAssembly |
+| [**pbm-platform-lab**](https://github.com/gerardrecinto/pbm-platform-lab) | Synthetic claim adjudicator on Kubernetes with a canary that rolls itself back | Argo CD, Istio, Redis |
 
 ---
 
-## Selected Impact
+## How I work
 
-- **$26.28M/year** in S3 cost savings by tiering 9 PB of data to Glacier Deep Archive.
-- **CI build time 6h59m to 15 min** by moving large binary assets out of Git LFS into a dedicated artifact platform with multi-threaded Python.
-- **Release cycle 2+ hours to 5 min**, and MTTR **30 min to 2 min** through rollback automation.
-- **475+ Jenkins pipelines** across 10+ product lines and 5 global regions.
-- Built MCP tooling that connects AI assistants to engineering systems like GitHub, Jenkins, Kubernetes, AWS, Grafana, Jira, and Confluence.
+- **Stop the risky step, then say what comes first.** A good pipeline tells you which check to run, not only that it failed.
+- **Let people try it before they trust it.** Run it in the browser, read the source.
+- **Keep the workflow readable.** The automation that lasts is the kind a new engineer can follow in an afternoon.
 
 ---
 
-## Current Startup Bets
+<div align="center">
 
-| Bet | Wedge | First Customer |
-|---|---|---|
-| DevOpsLedger | Decision records for infra changes, rollback readiness, and change-risk memory. | Platform teams with change review pain. |
-| DevOps MCP | Natural-language control plane for engineering operations. | DevOps teams drowning in dashboards and runbooks. |
-| Singing Coach AI | Upload a recording and get actionable vocal coaching feedback. | Singers, creators, voice coaches, music schools. |
-| Robo Trainer MCP | AI training assistant with structured coaching memory. | Strength athletes and personal trainers. |
+Full portfolio, experience and badges: **[joltrinhq.com/about](https://joltrinhq.com/about/)**
 
-More detail: [Monetization Map](docs/monetization-map.md)
-
-Full account strategy: [Repository Audit](docs/repository-audit.md)
-
----
-
-## Portfolio Demo
-
-![Demo](docs/assets/demo.gif)
-
----
-
-## Tools & Experience
-
-| Tool | Years | Where It Shows |
-|---|---:|---|
-| Python | 8 | [platform-toolkit](https://github.com/gerardrecinto/platform-toolkit), [devops-mcp](https://github.com/gerardrecinto/devops-mcp), [devopsledger](https://github.com/gerardrecinto/devopsledger) |
-| Jenkins / Groovy | 8 | [groovylibrary](https://github.com/gerardrecinto/groovylibrary), [jenkins-pipeline-reference-groovylibrary](https://github.com/gerardrecinto/jenkins-pipeline-reference-groovylibrary) |
-| Kubernetes | 7 | [Terraform](https://github.com/gerardrecinto/Terraform), [gpu_app_deployments](https://github.com/gerardrecinto/gpu_app_deployments), [argocd-gitops](https://github.com/gerardrecinto/argocd-gitops) |
-| Terraform | 6 | [Terraform](https://github.com/gerardrecinto/Terraform), [azure-infrastructure](https://github.com/gerardrecinto/azure-infrastructure) |
-| AWS / Azure / GCP | 6 | Cloud IaC, deployment automation, cost control, and platform reliability. |
-| MCP / AI Tooling | 2 | [devops-mcp](https://github.com/gerardrecinto/devops-mcp), [robo-trainer-mcp](https://github.com/gerardrecinto/robo-trainer-mcp) |
-
----
-
-## Good Reasons To Reach Out
-
-- You want to turn DevOps knowledge, logs, incidents, and change history into an AI-readable operating layer.
-- You need CI/CD, GitOps, Kubernetes, Terraform, Jenkins, or cloud platform consulting.
-- You are exploring a startup around developer infrastructure, AI agents for operations, or coaching apps.
-- You want to collaborate on one of the open-source projects above.
-
----
-
-## GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=gerardrecinto&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gerardrecinto&layout=compact&theme=dark&hide_border=true&langs_count=8)
+</div>
