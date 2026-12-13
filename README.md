@@ -1,8 +1,10 @@
 <div align="center">
 
-# Gerard Louis Recinto
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b7285,100:1f6feb&height=200&section=header&text=Gerard+Louis+Recinto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Gerard Louis Recinto" width="100%" />
 
-**Senior DevOps and platform engineer. Co-founder of [Joltrin](https://joltrinhq.com).**
+<a href="https://joltrinhq.com/about/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1500&color=61DAFB&center=true&vCenter=true&width=760&height=50&lines=Senior+DevOps+and+platform+engineer;Co-founder+of+Joltrin%3A+guardrails+for+AI+agents;Kubernetes%2C+Terraform%2C+Go+and+CI%2FCD;Almost+six+years+at+Qualcomm;Merged+PRs+in+Argo+CD%2C+Helm%2C+Kustomize+and+Prometheus" alt="Typing animation of my roles" /></a>
+
+**Senior and platform engineer. Co-founder of [Joltrin](https://joltrinhq.com).**
 
 I build the pipelines, cloud infrastructure and Kubernetes platforms other engineers ship on.
 Now I'm building the same habit for AI agents: check the step before it runs, and say what to do first.
@@ -14,6 +16,15 @@ Now I'm building the same habit for AI agents: check the step before it runs, an
 
 San Diego, California &nbsp;|&nbsp; B.S. Mathematics and Computer Science, UC San Diego &nbsp;|&nbsp; AWS Certified Solutions Architect Associate
 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" width="100%" />
+</picture>
+
+<img src="https://ssr-contributions-svg.vercel.app/_/gerardrecinto?chart=3dbar&flatten=1&animation=wave&animation_duration=5&animation_delay=0.06&animation_amplitude=24&animation_frequency=0.1&animation_wave_center=0_3&weeks=26&theme=cyan&format=svg&dark=true" alt="Animated 3D contribution bars for the last 26 weeks" width="100%" />
+
 </div>
 
 ---
@@ -22,7 +33,7 @@ San Diego, California &nbsp;|&nbsp; B.S. Mathematics and Computer Science, UC Sa
 
 Joltrin blocks a risky AI agent step, like dropping a database, until the steps before it are recorded, and tells the agent what to do first. Open source under the MIT license, and you can try the barrier in your browser first.
 
-I co-founded it with Gerardo Recinto and have written about 445 commits. The parts agents and clusters talk to:
+I co-founded it with Gerardo Recinto and have written 500+ commits. The parts agents and clusters talk to:
 
 | Piece | What it does |
 |---|---|
@@ -42,10 +53,10 @@ The commit history is public, so every row can be checked: [SharedCode/joltrin](
 
 | Result | How |
 |---|---|
-| **475+ Jenkins pipelines** across 10 product lines and 5 regions | Shared Jenkins libraries used by 100+ developers |
+| **Hundreds of Jenkins pipelines** across 10 product lines | A versioned shared library teams chose to adopt (44 of 53 repositories) |
 | **CI build: 6h 59m to about 15 min** | Git LFS to Artifactory, plus a Python 3 multiprocessing script |
-| **Release: 2 hours to 5 minutes, MTTR: 30 minutes to 2 minutes** | Deployment gates and automated rollback |
-| **9 PB moved to Glacier Deep Archive, about $26M a year saved** | S3 lifecycle change. Figure reported by our AWS technical account manager |
+| **Release: 2+ hours to about 5 minutes. Recovery of a bad feature-environment deploy: about 30 to about 2 minutes** | Health gates and automated rollback |
+| **Crash logs moved to Glacier Deep Archive after 30 days, about $26M a year at scale** | S3 lifecycle rule. The figure is our AWS technical account manager's estimate |
 
 Qualcomm Impact Award, June 2023. These come from my professional work. They are not Joltrin customer results, and no employer or vendor endorses Joltrin.
 
@@ -67,6 +78,25 @@ Qualcomm Impact Award, June 2023. These come from my professional work. They are
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 AI agents: Model Context Protocol, Agent2Agent, guardrails that gate risky steps. Cloud and Kubernetes: admission control, cert-manager, Prometheus, network policy, Kyverno image checks on AKS, kind cluster tests. Delivery: signed and scanned container images, Cloudflare deploys with rollback, Playwright tests in three browsers.
+
+---
+
+## Live stats
+
+<div align="center">
+
+<a href="https://github.com/gerardrecinto"><img src="https://github-readme-stats.vercel.app/api?username=gerardrecinto&show_icons=true&theme=react&bg_color=20232A&hide_border=true&card_width=400" alt="GitHub stats" height="190" /></a>
+<a href="https://github.com/gerardrecinto"><img src="https://streak-stats.demolab.com?user=gerardrecinto&theme=react&background=20232A&hide_border=true" alt="Contribution streak" height="190" /></a>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gerardrecinto&theme=react" alt="Repositories per language" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gerardrecinto&theme=react" alt="Most committed language" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gerardrecinto&theme=react" alt="Profile details" width="32%" />
+
+<img src="https://skillicons.dev/icons?i=go,python,rust,kubernetes,terraform,aws,jenkins,githubactions,prometheus,grafana,docker,linux&perline=12" alt="Skills" />
+
+</div>
+
+Cards load live from public services and show GitHub activity only.
 
 ---
 
