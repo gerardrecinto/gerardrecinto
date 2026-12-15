@@ -1,13 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b7285,100:1f6feb&height=200&section=header&text=Gerard+Louis+Recinto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Gerard Louis Recinto" width="100%" />
-
-<a href="https://joltrinhq.com/about/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1500&color=61DAFB&center=true&vCenter=true&width=760&height=50&lines=Senior+DevOps+and+platform+engineer;Founder+of+Joltrin%3A+guardrails+for+AI+agents;Kubernetes%2C+Terraform%2C+Go+and+CI%2FCD;Almost+six+years+at+Qualcomm;Merged+PRs+in+Argo+CD%2C+Helm%2C+Kustomize+and+Prometheus" alt="Typing animation of my roles" /></a>
+<a href="https://joltrinhq.com/about/"><img src="docs/assets/profile-banner.svg" alt="Gerard Louis Recinto | Platform engineering" width="100%" /></a>
 
 **Senior DevOps and platform engineer. Founder of [Joltrin](https://joltrinhq.com).**
 
-I build the pipelines, cloud infrastructure and Kubernetes platforms other engineers ship on.
-Now I'm building the same habit for AI agents: check the step before it runs, and say what to do first.
+I build release pipelines and Kubernetes platforms. I built Joltrin’s agent tools to answer two questions. Can this step run? If it’s blocked, what’s missing?
+
+[Try Joltrin](https://joltrinhq.com/) · [Trace a pharmacy claim](https://gerardrecinto.github.io/pbm-platform-lab/#try) · [See my Medicare pricer PRs](https://github.com/DSACMS/MedicareClaimsPricerSource/pulls?q=is%3Apr+author%3Agerardrecinto+is%3Amerged)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-joltrinhq.com%2Fabout-0b7285?style=for-the-badge)](https://joltrinhq.com/about/)
 [![Joltrin](https://img.shields.io/badge/Joltrin-open%20source-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SharedCode/joltrin)
@@ -17,23 +16,15 @@ Now I'm building the same habit for AI agents: check the step before it runs, an
 San Diego, California &nbsp;|&nbsp; B.S. Mathematics and Computer Science, UC San Diego &nbsp;|&nbsp; AWS Certified Solutions Architect Associate
 
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" width="100%" />
-</picture>
-
-<img src="https://ssr-contributions-svg.vercel.app/_/gerardrecinto?chart=3dbar&flatten=1&animation=wave&animation_duration=5&animation_delay=0.06&animation_amplitude=24&animation_frequency=0.1&animation_wave_center=0_3&weeks=26&theme=cyan&format=svg&dark=true" alt="Animated 3D contribution bars for the last 26 weeks" width="100%" />
-
 </div>
 
 ---
 
 ## What I'm building: Joltrin
 
-Joltrin blocks a risky AI agent step, like dropping a database, until the steps before it are recorded, and tells the agent what to do first. Open source under the MIT license, and you can try the barrier in your browser first.
+If an agent tries to drop a database before it records the required steps, Joltrin blocks the request and tells it what’s missing. [Try it in your browser](https://joltrinhq.com/agents/).
 
-I founded it with Gerardo Recinto, who wrote the storage engine, and I have written 500+ commits. The parts agents and clusters talk to:
+I founded it with Gerardo Recinto, who wrote the storage engine, and built the integrations below.
 
 | Piece | What it does |
 |---|---|
@@ -47,9 +38,9 @@ The commit history is public, so every row can be checked: [SharedCode/joltrin](
 
 ---
 
-## Day job
+## My work at Qualcomm
 
-**Senior Engineer, DevOps and Platform Engineering at Qualcomm** (Oct 2022 to present, at Qualcomm since Mar 2021). AWS infrastructure and production reliability for Qualcomm Device Cloud, AI Hub and public AI APIs on Kubernetes, EKS and Terraform.
+**Senior Engineer, DevOps and Platform Engineering at Qualcomm**. AWS infrastructure and production reliability for Qualcomm Device Cloud, AI Hub and public AI APIs on Kubernetes, EKS and Terraform.
 
 | Result | How |
 |---|---|
@@ -82,6 +73,18 @@ AI agents: Model Context Protocol, Agent2Agent, guardrails that gate risky steps
 ---
 
 ## Live stats
+
+<details><summary>Animated contribution history</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" width="100%" />
+</picture>
+
+<img src="https://ssr-contributions-svg.vercel.app/_/gerardrecinto?chart=3dbar&flatten=1&animation=wave&animation_duration=5&animation_delay=0.06&animation_amplitude=24&animation_frequency=0.1&animation_wave_center=0_3&weeks=26&theme=cyan&format=svg&dark=true" alt="Animated 3D contribution bars for the last 26 weeks" width="100%" />
+
+</details>
 
 <div align="center">
 
