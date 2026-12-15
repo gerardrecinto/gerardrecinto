@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://joltrinhq.com/about/"><img src="docs/assets/profile-banner.svg" alt="Gerard Louis Recinto | Platform engineering" width="100%" /></a>
+<a href="https://joltrinhq.com/about/"><img src="docs/assets/hero.svg" alt="Gerard Louis Recinto. Roles cycle: senior DevOps and platform engineer, founder of Joltrin, Kubernetes Terraform Go and CI/CD, almost six years at Qualcomm, merged PRs in Argo CD Helm Kustomize and Prometheus." width="100%" /></a>
 
 **Senior DevOps and platform engineer. Founder of [Joltrin](https://joltrinhq.com).**
 
@@ -18,11 +18,27 @@ San Diego, California &nbsp;|&nbsp; B.S. Mathematics and Computer Science, UC Sa
 
 </div>
 
+<div align="center">
+
+<img src="docs/assets/release-path.svg" alt="Release path: push, build, scan and sign, Argo CD, canary, live. A failed health check rolls the canary back." width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" width="100%" />
+</picture>
+
+<img src="https://ssr-contributions-svg.vercel.app/_/gerardrecinto?chart=3dbar&flatten=1&animation=wave&animation_duration=5&animation_delay=0.06&animation_amplitude=24&animation_frequency=0.1&animation_wave_center=0_3&weeks=26&theme=cyan&format=svg&dark=true" alt="Animated 3D contribution bars for the last 26 weeks" width="100%" />
+
+</div>
+
 ---
 
 ## What I'm building: Joltrin
 
 If an agent tries to drop a database before it records the required steps, Joltrin blocks the request and tells it what’s missing. [Try it in your browser](https://joltrinhq.com/agents/).
+
+<img src="docs/assets/barrier-demo.svg" alt="Animation: drop_prod_db is blocked, validate_backup is blocked, take_backup is allowed, validate_backup is allowed, then drop_prod_db is allowed." width="100%" />
 
 I founded it with Gerardo Recinto, who wrote the storage engine, and built the integrations below.
 
@@ -73,18 +89,6 @@ AI agents: Model Context Protocol, Agent2Agent, guardrails that gate risky steps
 ---
 
 ## Live stats
-
-<details><summary>Animated contribution history</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" width="100%" />
-</picture>
-
-<img src="https://ssr-contributions-svg.vercel.app/_/gerardrecinto?chart=3dbar&flatten=1&animation=wave&animation_duration=5&animation_delay=0.06&animation_amplitude=24&animation_frequency=0.1&animation_wave_center=0_3&weeks=26&theme=cyan&format=svg&dark=true" alt="Animated 3D contribution bars for the last 26 weeks" width="100%" />
-
-</details>
 
 <div align="center">
 
