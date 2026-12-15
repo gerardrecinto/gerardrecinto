@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-labelledby="t d">
+<title id="t">Joltrin barrier demo</title>
+<desc id="d">drop_prod_db is blocked, validate_backup is blocked, take_backup is allowed, validate_backup is allowed, then drop_prod_db is allowed.</desc>
+<style>
+.m{font:500 20px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;fill:#cbd5e1;white-space:pre}
+.ok{fill:#4ade80;font-weight:700} .no{fill:#fb7185;font-weight:700} .dim{fill:#64748b}
+.still{display:none}
+@media (prefers-reduced-motion: reduce){.anim{display:none}.still{display:inline}*{animation:none!important}}
+</style>
+<rect width="1280" height="330" rx="14" fill="#0b1020"/>
+<rect width="1280" height="40" rx="14" fill="#151d33"/><rect y="26" width="1280" height="14" fill="#151d33"/>
+<circle cx="26" cy="20" r="6" fill="#fb7185"/><circle cx="48" cy="20" r="6" fill="#fbbf24"/><circle cx="70" cy="20" r="6" fill="#4ade80"/>
+<text class="m dim" x="640.0" y="26" text-anchor="middle" style="font-size:14px">joltrin: verify_barrier</text>
+<g class="anim">
+<g opacity="0"><text class="m" x="40" y="92">drop_prod_db     <tspan class="no">blocked</tspan><tspan class="dim">  backup_validated is missing</tspan></text><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0429;0.9500"/></g>
+<g opacity="0"><text class="m" x="40" y="136">validate_backup  <tspan class="no">blocked</tspan><tspan class="dim">  backup_taken is missing</tspan></text><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1786;0.9500"/></g>
+<g opacity="0"><text class="m" x="40" y="180">take_backup      <tspan class="ok">allowed</tspan><tspan class="dim"></tspan></text><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3143;0.9500"/></g>
+<g opacity="0"><text class="m" x="40" y="224">validate_backup  <tspan class="ok">allowed</tspan><tspan class="dim"></tspan></text><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.4500;0.9500"/></g>
+<g opacity="0"><text class="m" x="40" y="268">drop_prod_db     <tspan class="ok">allowed</tspan><tspan class="dim"></tspan></text><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5857;0.9500"/></g>
+<text class="m" x="40" y="320" opacity="0"><tspan class="dim">trace t1: </tspan><tspan class="ok">the drop ran only after the backup was validated</tspan><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.7214;0.95"/></text>
+</g><g class="still">
+<text class="m" x="40" y="92">drop_prod_db     <tspan class="no">blocked</tspan><tspan class="dim">  backup_validated is missing</tspan></text>
+<text class="m" x="40" y="136">validate_backup  <tspan class="no">blocked</tspan><tspan class="dim">  backup_taken is missing</tspan></text>
+<text class="m" x="40" y="180">take_backup      <tspan class="ok">allowed</tspan><tspan class="dim"></tspan></text>
+<text class="m" x="40" y="224">validate_backup  <tspan class="ok">allowed</tspan><tspan class="dim"></tspan></text>
+<text class="m" x="40" y="268">drop_prod_db     <tspan class="ok">allowed</tspan><tspan class="dim"></tspan></text>
+<text class="m" x="40" y="320"><tspan class="dim">trace t1: </tspan><tspan class="ok">the drop ran only after the backup was validated</tspan></text></g></svg>

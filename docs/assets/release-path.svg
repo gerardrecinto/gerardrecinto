@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="270" viewBox="0 0 1280 270" role="img" aria-labelledby="t d">
+<title id="t">Release path</title>
+<desc id="d">A change moves from push to build, scan and sign, Argo CD sync and canary to live. A failed health check sends the canary back to the previous version.</desc>
+<style>
+.l{font:700 17px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e2e8f0}
+.s{font:500 12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#94a3b8}
+.r{font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#fb7185}
+.flow{stroke-dasharray:6 8;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-14}}
+.still{display:none}
+@media (prefers-reduced-motion: reduce){.anim{display:none}.still{display:inline}*{animation:none!important}}
+</style>
+<rect width="1280" height="270" rx="16" fill="#0b1020"/>
+<line class="flow" x1="178" y1="105" x2="270" y2="105" stroke="#334155" stroke-width="2.5"/>
+<line class="flow" x1="386" y1="105" x2="478" y2="105" stroke="#334155" stroke-width="2.5"/>
+<line class="flow" x1="594" y1="105" x2="686" y2="105" stroke="#334155" stroke-width="2.5"/>
+<line class="flow" x1="802" y1="105" x2="894" y2="105" stroke="#334155" stroke-width="2.5"/>
+<line class="flow" x1="1010" y1="105" x2="1102" y2="105" stroke="#334155" stroke-width="2.5"/>
+<path d="M952 149 C952 200 744 200 744 149" fill="none" stroke="#fb7185" stroke-width="2" stroke-dasharray="5 6" opacity=".7"/>
+<text class="r" x="848.0" y="189" text-anchor="middle">health check fails: roll back</text>
+<g>
+<rect x="62" y="71" width="116" height="68" rx="12" fill="#111a2e" stroke="#38bdf8" stroke-width="1.6">
+<animate attributeName="stroke-width" dur="9.0s" repeatCount="indefinite" values="1.6;1.6;4;1.6;1.6" keyTimes="0;0.000;0.000;0.080;1"/>
+<animate attributeName="fill" dur="9.0s" repeatCount="indefinite" values="#111a2e;#111a2e;#38bdf833;#111a2e;#111a2e" keyTimes="0;0.000;0.000;0.080;1"/></rect>
+<text class="l" x="120" y="102" text-anchor="middle">Push</text>
+<text class="s" x="120" y="123" text-anchor="middle">git</text></g>
+<g>
+<rect x="270" y="71" width="116" height="68" rx="12" fill="#111a2e" stroke="#38bdf8" stroke-width="1.6">
+<animate attributeName="stroke-width" dur="9.0s" repeatCount="indefinite" values="1.6;1.6;4;1.6;1.6" keyTimes="0;0.104;0.124;0.204;1"/>
+<animate attributeName="fill" dur="9.0s" repeatCount="indefinite" values="#111a2e;#111a2e;#38bdf833;#111a2e;#111a2e" keyTimes="0;0.104;0.124;0.204;1"/></rect>
+<text class="l" x="328" y="102" text-anchor="middle">Build</text>
+<text class="s" x="328" y="123" text-anchor="middle">Jenkins</text></g>
+<g>
+<rect x="478" y="71" width="116" height="68" rx="12" fill="#111a2e" stroke="#2dd4bf" stroke-width="1.6">
+<animate attributeName="stroke-width" dur="9.0s" repeatCount="indefinite" values="1.6;1.6;4;1.6;1.6" keyTimes="0;0.228;0.248;0.328;1"/>
+<animate attributeName="fill" dur="9.0s" repeatCount="indefinite" values="#111a2e;#111a2e;#2dd4bf33;#111a2e;#111a2e" keyTimes="0;0.228;0.248;0.328;1"/></rect>
+<text class="l" x="536" y="102" text-anchor="middle">Scan + sign</text>
+<text class="s" x="536" y="123" text-anchor="middle">Trivy</text></g>
+<g>
+<rect x="686" y="71" width="116" height="68" rx="12" fill="#111a2e" stroke="#a78bfa" stroke-width="1.6">
+<animate attributeName="stroke-width" dur="9.0s" repeatCount="indefinite" values="1.6;1.6;4;1.6;1.6" keyTimes="0;0.352;0.372;0.452;1"/>
+<animate attributeName="fill" dur="9.0s" repeatCount="indefinite" values="#111a2e;#111a2e;#a78bfa33;#111a2e;#111a2e" keyTimes="0;0.352;0.372;0.452;1"/></rect>
+<text class="l" x="744" y="102" text-anchor="middle">Argo CD</text>
+<text class="s" x="744" y="123" text-anchor="middle">GitOps</text></g>
+<g>
+<rect x="894" y="71" width="116" height="68" rx="12" fill="#111a2e" stroke="#f59e0b" stroke-width="1.6">
+<animate attributeName="stroke-width" dur="9.0s" repeatCount="indefinite" values="1.6;1.6;4;1.6;1.6" keyTimes="0;0.476;0.496;0.576;1"/>
+<animate attributeName="fill" dur="9.0s" repeatCount="indefinite" values="#111a2e;#111a2e;#f59e0b33;#111a2e;#111a2e" keyTimes="0;0.476;0.496;0.576;1"/></rect>
+<text class="l" x="952" y="102" text-anchor="middle">Canary</text>
+<text class="s" x="952" y="123" text-anchor="middle">Istio</text></g>
+<g>
+<rect x="1102" y="71" width="116" height="68" rx="12" fill="#111a2e" stroke="#84cc16" stroke-width="1.6">
+<animate attributeName="stroke-width" dur="9.0s" repeatCount="indefinite" values="1.6;1.6;4;1.6;1.6" keyTimes="0;0.600;0.620;0.700;1"/>
+<animate attributeName="fill" dur="9.0s" repeatCount="indefinite" values="#111a2e;#111a2e;#84cc1633;#111a2e;#111a2e" keyTimes="0;0.600;0.620;0.700;1"/></rect>
+<text class="l" x="1160" y="102" text-anchor="middle">Live</text>
+<text class="s" x="1160" y="123" text-anchor="middle">Kubernetes</text></g>
+<g class="anim"><circle r="7" fill="#fff"><animateMotion dur="9.0s" repeatCount="indefinite" path="M120 105 L1160 105" keyPoints="0;1;1" keyTimes="0;0.62;1" calcMode="linear"/>
+<animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.62;0.7;1"/></circle>
+<circle r="14" fill="none" stroke="#fff" stroke-opacity=".35"><animateMotion dur="9.0s" repeatCount="indefinite" path="M120 105 L1160 105" keyPoints="0;1;1" keyTimes="0;0.62;1" calcMode="linear"/>
+<animate attributeName="opacity" dur="9.0s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.62;0.7;1"/></circle></g>
+<text class="s" x="640.0" y="254" text-anchor="middle">The pattern behind my Qualcomm work and pbm-platform-lab. Qualcomm: release 2+ hours to about 5 minutes, bad deploy recovery about 30 to about 2 minutes</text>
+</svg>
