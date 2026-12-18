@@ -6,7 +6,7 @@
 
 I build release pipelines and Kubernetes platforms. I built Joltrin’s agent tools to answer two questions. Can this step run? If it’s blocked, what’s missing?
 
-[Try Joltrin](https://joltrinhq.com/) · [Trace a pharmacy claim](https://gerardrecinto.github.io/pbm-platform-lab/#try) · [See my Medicare pricer PRs](https://github.com/DSACMS/MedicareClaimsPricerSource/pulls?q=is%3Apr+author%3Agerardrecinto+is%3Amerged)
+[Try Joltrin](https://joltrinhq.com/) · [Replay a Raft failure](https://gerardrecinto.github.io/raft/) · [Catch Istio 503s](https://gerardrecinto.github.io/meshdoctor/) · [Ask AI about prod](https://gerardrecinto.github.io/devops-mcp/) · [One-job macOS runner](https://gerardrecinto.github.io/macos-fleet-matrix/)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-joltrinhq.com%2Fabout-0b7285?style=for-the-badge)](https://joltrinhq.com/about/)
 [![Joltrin](https://img.shields.io/badge/Joltrin-open%20source-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SharedCode/joltrin)
