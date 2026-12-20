@@ -6,6 +6,11 @@
 <linearGradient id="nm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#8be9ff"/></linearGradient>
 <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b7285" stop-opacity=".55"/><stop offset="1" stop-color="#1f6feb" stop-opacity=".55"/></linearGradient>
 <linearGradient id="w2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".22"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".22"/></linearGradient>
+<linearGradient id="r0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<linearGradient id="r1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="r2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<linearGradient id="r3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<linearGradient id="r4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
 <clipPath id="frame"><rect width="800" height="300" rx="14"/></clipPath>
 </defs>
 <style>
@@ -21,6 +26,8 @@
 @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-100px);opacity:0}}
 .in{animation:in 1.1s cubic-bezier(.2,.8,.2,1) both}
 @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.rl{opacity:0;animation:roleSlide 18s cubic-bezier(.2,.8,.2,1) infinite both}
+@keyframes roleSlide{0%{opacity:0;transform:translateY(30px)}3.5%{opacity:1;transform:translateY(0)}17%{opacity:1;transform:translateY(0)}20.5%{opacity:0;transform:translateY(-30px)}100%{opacity:0;transform:translateY(-30px)}}
 @media (prefers-reduced-motion: reduce){.anim{display:none}.still{display:inline}*{animation:none!important}}
 </style>
 <g clip-path="url(#frame)">
@@ -48,7 +55,7 @@
 </g>
 <g class="in"><text x="400.0" y="104" text-anchor="middle" class="name">Gerard Louis Recinto</text></g>
 <line x1="260.0" y1="126" x2="540.0" y2="126" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round"/>
-<g class="anim"><text x="400.0" y="196" text-anchor="middle" class="role" opacity="1"><animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" keyTimes="0.00000;0.17222;0.20000;0.97222;1.00000" values="1;1;0;0;1"/>Senior DevOps and platform engineer</text><text x="400.0" y="196" text-anchor="middle" class="role" opacity="0"><animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" keyTimes="0.00000;0.20000;0.22778;0.37222;0.40000;1.00000" values="0;0;1;1;0;0"/>Founder of Joltrin, guardrails for AI agents</text><text x="400.0" y="196" text-anchor="middle" class="role" opacity="0"><animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" keyTimes="0.00000;0.40000;0.42778;0.57222;0.60000;1.00000" values="0;0;1;1;0;0"/>Kubernetes, Terraform, Go, CI/CD</text><text x="400.0" y="196" text-anchor="middle" class="role" opacity="0"><animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" keyTimes="0.00000;0.60000;0.62778;0.77222;0.80000;1.00000" values="0;0;1;1;0;0"/>Almost six years at Qualcomm</text><text x="400.0" y="196" text-anchor="middle" class="role" opacity="0"><animate attributeName="opacity" dur="18.0s" repeatCount="indefinite" keyTimes="0.00000;0.80000;0.82778;0.97222;1.00000;1.00000" values="0;0;1;1;0;0"/>Merged PRs in Argo CD, Helm, Prometheus</text></g>
+<g class="anim"><text x="400.0" y="196" text-anchor="middle" class="role rl" style="fill:url(#r0);animation-delay:0.0s">Senior DevOps and platform engineer</text><text x="400.0" y="196" text-anchor="middle" class="role rl" style="fill:url(#r1);animation-delay:3.6s">Founder of Joltrin, guardrails for AI agents</text><text x="400.0" y="196" text-anchor="middle" class="role rl" style="fill:url(#r2);animation-delay:7.2s">Kubernetes, Terraform, Go, CI/CD</text><text x="400.0" y="196" text-anchor="middle" class="role rl" style="fill:url(#r3);animation-delay:10.8s">Almost six years at Qualcomm</text><text x="400.0" y="196" text-anchor="middle" class="role rl" style="fill:url(#r4);animation-delay:14.4s">Merged PRs in Argo CD, Helm, Prometheus</text></g>
 <text class="role still" x="400.0" y="196" text-anchor="middle">Senior DevOps and platform engineer</text>
 <text x="400.0" y="236" text-anchor="middle" class="sub in" style="animation-delay:.9s">SAN DIEGO / QUALCOMM / JOLTRIN</text>
 </g></svg>
