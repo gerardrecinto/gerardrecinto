@@ -95,11 +95,11 @@ B.S. Mathematics and Computer Science, UC San Diego. AWS Certified Solutions Arc
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/activity-dark.svg" />
-  <img src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/activity-light.svg" width="100%" alt="One bar per week of GitHub contributions over the last year" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/refs/heads/output/activity-dark.svg" />
+  <img src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/refs/heads/output/activity-light.svg" width="100%" alt="One bar per week of GitHub contributions over the last year" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/refs/heads/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/refs/heads/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </picture>
