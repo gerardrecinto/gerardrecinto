@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+import draw_profile as draw  # noqa: E402
 import update_upstream as up  # noqa: E402
 
 PICKS = json.loads((ROOT / "data/featured.json").read_text())
@@ -92,6 +93,14 @@ class Output(unittest.TestCase):
             self.assertIn("prefers-reduced-motion", image)
         for p in PICKS["featured"]:
             self.assertLessEqual(len(p["short"]), 46)
+
+    def test_profile_art_is_current_and_valid(self):
+        for name, content in draw.static_files().items():
+            self.assertEqual((ROOT / name).read_text(), content, f"{name}: run scripts/draw_profile.py")
+        for c in draw.COLORS.values():
+            for image in (draw.banner(c), draw.barrier(c), draw.release(c), draw.activity(c, [0, 3, 90]), draw.activity(c, [0])):
+                ET.fromstring(image)
+                self.assertIn("prefers-reduced-motion", image)
 
     def test_missing_marker_fails(self):
         with self.assertRaises(up.UpstreamError):
