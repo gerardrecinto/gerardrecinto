@@ -54,6 +54,16 @@ The commit history is public, so every row can be checked: [SharedCode/joltrin](
 
 ---
 
+## Merged upstream
+
+I fix bugs and docs in other projects too. As of December 2026, 30 of my pull requests are merged in 22 outside repositories.
+
+<a href="https://github.com/search?q=author%3Agerardrecinto+is%3Apr+is%3Amerged+-user%3Agerardrecinto+-user%3ASharedCode&type=pullrequests"><img src="docs/assets/merged-upstream.svg" alt="Animation: my pull requests merging into main at Istio, Prometheus procfs, Microsoft WIL, Sony STAMP, Apple SwiftNIO SSH, Qualcomm GenieX, Argo CD and Helm." width="100%" /></a>
+
+Read the diffs: [Istio](https://github.com/istio/istio/pull/62986) · [procfs](https://github.com/prometheus/procfs/pull/884) · [WIL](https://github.com/microsoft/wil/pull/681) · [STAMP](https://github.com/sony/stamp/pull/119) · [SwiftNIO SSH](https://github.com/apple/swift-nio-ssh/pull/270) · [GenieX](https://github.com/qualcomm/GenieX/pull/1707) · [Argo CD](https://github.com/argoproj/argo-cd/pull/31329) · [Helm](https://github.com/helm/helm/pull/32730) · [Kustomize](https://github.com/kubernetes-sigs/kustomize/pull/6314) · [Terraform AWS provider](https://github.com/hashicorp/terraform-provider-aws/pull/50289) · [Atlantis](https://github.com/runatlantis/atlantis/pull/6960) · [all of them](https://github.com/search?q=author%3Agerardrecinto+is%3Apr+is%3Amerged+-user%3Agerardrecinto+-user%3ASharedCode&type=pullrequests)
+
+---
+
 ## My work at Qualcomm
 
 **Senior Engineer, DevOps and Platform Engineering at Qualcomm**. AWS infrastructure and production reliability for Qualcomm Device Cloud, AI Hub and public AI APIs on Kubernetes, EKS and Terraform.
@@ -92,7 +102,7 @@ AI agents: Model Context Protocol, Agent2Agent, guardrails that gate risky steps
 
 <div align="center">
 
-<a href="https://github.com/gerardrecinto"><img src="https://github-readme-stats.vercel.app/api?username=gerardrecinto&show_icons=true&theme=react&bg_color=20232A&hide_border=true&card_width=400" alt="GitHub stats" height="190" /></a>
+<a href="https://github.com/gerardrecinto"><img src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-stats.svg" alt="GitHub stats" height="190" /></a>
 <a href="https://github.com/gerardrecinto"><img src="https://streak-stats.demolab.com?user=gerardrecinto&theme=react&background=20232A&hide_border=true" alt="Contribution streak" height="190" /></a>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gerardrecinto&theme=react" alt="Repositories per language" width="32%" />
@@ -103,7 +113,7 @@ AI agents: Model Context Protocol, Agent2Agent, guardrails that gate risky steps
 
 </div>
 
-Cards load live from public services and show GitHub activity only.
+Cards come from public services and show GitHub activity only.
 
 ---
 

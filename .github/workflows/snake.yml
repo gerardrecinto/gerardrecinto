@@ -20,6 +20,20 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+      # The card service takes about 4 seconds, too slow for GitHub's image proxy, so visitors
+      # saw a broken image. Save a copy daily, and keep yesterday's if the service is down.
+      - name: Save the stats card
+        run: |
+          card="https://github-readme-stats.vercel.app/api?username=${GITHUB_REPOSITORY_OWNER}&show_icons=true&theme=react&bg_color=20232A&hide_border=true&card_width=400"
+          last="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/output/github-stats.svg"
+          for url in "$card" "$card" "$card" "$last"; do
+            if curl -fsS --max-time 30 "$url" -o card.svg && grep -q 'GitHub Stats, Rank' card.svg; then
+              mv card.svg dist/github-stats.svg
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::warning::no stats card today"
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
