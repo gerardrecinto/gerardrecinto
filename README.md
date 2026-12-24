@@ -1,4 +1,7 @@
-# Gerard Louis Recinto
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg" />
+  <img src="docs/assets/banner-light.svg" width="100%" alt="Gerard Louis Recinto" />
+</picture>
 
 **Senior DevOps and platform engineer. Founder of [Joltrin](https://joltrinhq.com).**
 
@@ -10,13 +13,10 @@ I build release pipelines, Kubernetes platforms and the checks that stop a bad c
 
 Joltrin blocks an AI agent's risky step until the steps before it are recorded, then tells the agent what's missing. It's open source: an MCP server, an Agent2Agent bridge and a Kubernetes admission gate.
 
-```text
-drop_prod_db      blocked   backup_validated missing
-validate_backup   blocked   backup_taken missing
-take_backup       allowed
-validate_backup   allowed
-drop_prod_db      allowed
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/barrier-dark.svg" />
+  <img src="docs/assets/barrier-light.svg" width="640" alt="drop_prod_db is blocked until take_backup and validate_backup are recorded. Then it is allowed." />
+</picture>
 
 [Try it in your browser](https://joltrinhq.com/agents/) · [Read the source](https://github.com/SharedCode/joltrin)
 
@@ -59,6 +59,8 @@ Docs and cleanup, also merged: [Argo CD](https://github.com/argoproj/argo-cd/pul
 | [macos-fleet-matrix](https://gerardrecinto.github.io/macos-fleet-matrix/) | Design and simulator for macOS CI runners that serve one job each |
 | [raft](https://gerardrecinto.github.io/raft/) | Raft consensus in Go with fault injection you can replay |
 
+More: [proofgate](https://gerardrecinto.github.io/proofgate/) · [pbm-platform-lab](https://gerardrecinto.github.io/pbm-platform-lab/) · [saas-governance-kit](https://gerardrecinto.github.io/saas-governance-kit/) · [airgap-platform-kit](https://gerardrecinto.github.io/airgap-platform-kit/) · [ai-delivery-observability-kit](https://gerardrecinto.github.io/ai-delivery-observability-kit/) · [terraform-infra-blueprints](https://gerardrecinto.github.io/terraform-infra-blueprints/) · [robo-trainer-mcp](https://gerardrecinto.github.io/robo-trainer-mcp/)
+
 ## Qualcomm
 
 Senior Engineer, DevOps and Platform Engineering. I ran AWS infrastructure and production reliability for Qualcomm Device Cloud, AI Hub and public AI APIs.
@@ -70,7 +72,18 @@ Senior Engineer, DevOps and Platform Engineering. I ran AWS infrastructure and p
 
 Qualcomm Impact Award, June 2023.
 
+## How I work
+
+Stop the risky step and say what comes first. Let people try it before they trust it. Keep it simple enough to follow in an afternoon.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/release-dark.svg" />
+  <img src="docs/assets/release-light.svg" width="640" alt="Release path: push, build, sign, sync, canary, live. A failed canary rolls back." />
+</picture>
+
 ## Core skills
+
+<img src="docs/assets/skills.svg" width="420" alt="Go, Python, Kubernetes, Terraform, AWS, Jenkins, GitHub Actions, Prometheus, Grafana, Docker, Linux" />
 
 **Platform:** Kubernetes, EKS, AKS, Terraform, AWS, Argo CD, Helm<br>
 **Delivery:** Jenkins, GitHub Actions, Artifactory, signed images, SBOM and scan gates<br>
@@ -78,3 +91,15 @@ Qualcomm Impact Award, June 2023.
 **Operations:** Prometheus, Grafana, rollback, incident response
 
 B.S. Mathematics and Computer Science, UC San Diego. AWS Certified Solutions Architect Associate.
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/activity-dark.svg" />
+  <img src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/activity-light.svg" width="100%" alt="One bar per week of GitHub contributions over the last year" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
+</picture>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="140" viewBox="0 0 640 140" role="img" aria-labelledby="t d">
+<title id="t">Gerard Louis Recinto</title>
+<desc id="d">Founder of Joltrin, guardrails for AI agents. Kubernetes, Terraform, Go and CI/CD. Almost six years at Qualcomm. Merged fixes in Istio and Prometheus.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}
+.n{font-size:38px;font-weight:800;fill:url(#g)}.r{font-size:22px;font-weight:600;fill:#59636e}
+.a{opacity:0;animation:r 14.4s cubic-bezier(.2,.8,.2,1) infinite both}.still{display:none}
+.w{animation:w 14s linear infinite}.x{animation-duration:22s;animation-direction:reverse}.y{animation-duration:32s}
+@keyframes r{0%{opacity:0;transform:translateY(14px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-14px)}}
+@keyframes w{to{transform:translateX(-320px)}}
+@media (prefers-reduced-motion:reduce){.a{display:none}.still{display:inline}.w{animation:none}}
+</style>
+<defs><linearGradient id="g"><stop stop-color="#0b7285"/><stop offset=".55" stop-color="#0969da"/><stop offset="1" stop-color="#6d28d9"/></linearGradient></defs>
+<path class="w y" fill="#6d28d9" fill-opacity=".16" d="M0 112Q80 90 160 112T320 112T480 112T640 112T800 112T960 112V140H0Z"/>
+<path class="w x" fill="#0969da" fill-opacity=".16" d="M0 118Q80 100 160 118T320 118T480 118T640 118T800 118T960 118V140H0Z"/>
+<path class="w" fill="#0b7285" fill-opacity=".16" d="M0 124Q80 110 160 124T320 124T480 124T640 124T800 124T960 124V140H0Z"/>
+<text class="n" x="320" y="44">Gerard Louis Recinto</text>
+<text class="r a" x="320" y="78" style="animation-delay:0s">Founder of Joltrin, guardrails for AI agents</text>
+<text class="r a" x="320" y="78" style="animation-delay:3.6s">Kubernetes, Terraform, Go and CI/CD</text>
+<text class="r a" x="320" y="78" style="animation-delay:7.2s">Almost six years at Qualcomm</text>
+<text class="r a" x="320" y="78" style="animation-delay:10.8s">Merged fixes in Istio and Prometheus</text>
+<text class="r still" x="320" y="78">Founder of Joltrin, guardrails for AI agents</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="156" viewBox="0 0 640 156" role="img" aria-labelledby="t d">
+<title id="t">Joltrin gate demo</title>
+<desc id="d">drop_prod_db is blocked, backup_validated missing. validate_backup is blocked, backup_taken missing. take_backup is allowed. validate_backup is allowed. drop_prod_db is allowed.</desc>
+<style>
+text{font:500 17px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;fill:#f0f6fc}
+.blocked{fill:#f85149;font-weight:700}.allowed{fill:#3fb950;font-weight:700}.m{fill:#9198a1}
+g{animation:12s linear infinite both}
+@keyframes s0{0%,4%{opacity:0}6%,95%{opacity:1}100%{opacity:0}}.s0{animation-name:s0}
+@keyframes s1{0%,17%{opacity:0}19%,95%{opacity:1}100%{opacity:0}}.s1{animation-name:s1}
+@keyframes s2{0%,30%{opacity:0}32%,95%{opacity:1}100%{opacity:0}}.s2{animation-name:s2}
+@keyframes s3{0%,43%{opacity:0}45%,95%{opacity:1}100%{opacity:0}}.s3{animation-name:s3}
+@keyframes s4{0%,56%{opacity:0}58%,95%{opacity:1}100%{opacity:0}}.s4{animation-name:s4}
+@media (prefers-reduced-motion:reduce){g{animation:none}}
+</style>
+<rect width="640" height="156" rx="8" fill="#151b23"/>
+<g class="s0"><text x="18" y="32">drop_prod_db</text><text class="blocked" x="196" y="32">blocked</text><text class="m" x="290" y="32">backup_validated missing</text></g>
+<g class="s1"><text x="18" y="59">validate_backup</text><text class="blocked" x="196" y="59">blocked</text><text class="m" x="290" y="59">backup_taken missing</text></g>
+<g class="s2"><text x="18" y="86">take_backup</text><text class="allowed" x="196" y="86">allowed</text><text class="m" x="290" y="86"></text></g>
+<g class="s3"><text x="18" y="113">validate_backup</text><text class="allowed" x="196" y="113">allowed</text><text class="m" x="290" y="113"></text></g>
+<g class="s4"><text x="18" y="140">drop_prod_db</text><text class="allowed" x="196" y="140">allowed</text><text class="m" x="290" y="140"></text></g>
+</svg>
