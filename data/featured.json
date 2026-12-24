@@ -1,0 +1,49 @@
+{
+  "exclude_owners": ["gerardrecinto", "SharedCode"],
+  "featured": [
+    {
+      "repo": "istio/istio", "number": 62986, "name": "Istio",
+      "short": "Count duplicates when comparing lists",
+      "detail": "`EqualUnordered` treated `[1, 2]` and `[1, 1]` as equal. The service model and CNI node agent both call it. Counts now have to match."
+    },
+    {
+      "repo": "qualcomm/GenieX", "number": 1706, "name": "Qualcomm GenieX",
+      "short": "Stop corrupt chunked downloads",
+      "detail": "A server that ignored `Range` had the whole file written at every chunk's offset. It now returns an error."
+    },
+    {
+      "repo": "omni-line/omni-audit", "number": 21, "name": "omni-audit",
+      "short": "Check real versions behind pnpm catalogs",
+      "detail": "The malicious package check couldn't see versions behind pnpm `catalog:` references. It now resolves them first."
+    },
+    {
+      "repo": "prometheus/procfs", "number": 884, "name": "Prometheus procfs",
+      "short": "Keep the last environment variable",
+      "detail": "`Proc.Environ()` dropped the last variable when the file had no trailing NUL."
+    },
+    {
+      "repo": "sony/stamp", "number": 119, "name": "Sony STAMP",
+      "short": "Return page two of group lists",
+      "detail": "The DynamoDB scan ignored its pagination token, so every page was page one."
+    },
+    {
+      "repo": "microsoft/wil", "number": 681, "name": "Microsoft WIL",
+      "short": "Close handles in the documented order",
+      "detail": "The folder watcher now closes its directory handle before `CloseThreadpoolIo`, as the Win32 docs require."
+    },
+    {
+      "repo": "apple/swift-nio-ssh", "number": 270, "name": "Apple SwiftNIO SSH",
+      "short": "Import Musl for static Linux builds",
+      "detail": "Certificate date code needs `timespec` and `time_t`, which come from Musl on static Linux targets."
+    }
+  ],
+  "also": [
+    {"repo": "argoproj/argo-cd", "number": 31329, "name": "Argo CD"},
+    {"repo": "runatlantis/atlantis", "number": 6960, "name": "Atlantis"},
+    {"repo": "istio/istio.io", "number": 17889, "name": "Istio docs"},
+    {"repo": "helm/helm", "number": 32730, "name": "Helm"},
+    {"repo": "kubernetes-sigs/kustomize", "number": 6314, "name": "Kustomize"},
+    {"repo": "hashicorp/terraform-provider-aws", "number": 50289, "name": "Terraform AWS provider"},
+    {"repo": "apple/container", "number": 2639, "name": "Apple container"}
+  ]
+}
