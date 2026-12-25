@@ -110,6 +110,13 @@ class Output(unittest.TestCase):
         for link in links:
             self.assertTrue(link.startswith("https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@"), link)
 
+    def test_new_image_gets_a_new_link(self):
+        name = "docs/assets/upstream-dark.svg"
+        one = up.stamp_images(ROOT, name, {name: "a"})
+        self.assertRegex(one, r"\.svg\?v=\w{8}$")
+        self.assertEqual(up.stamp_images(ROOT, one, {name: "a"}), one)
+        self.assertNotEqual(up.stamp_images(ROOT, one, {name: "b"}), one)
+
     def test_missing_marker_fails(self):
         with self.assertRaises(up.UpstreamError):
             up.replace_block("no markers", "upstream-count", "x")

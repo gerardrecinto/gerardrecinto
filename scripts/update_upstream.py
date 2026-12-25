@@ -8,6 +8,7 @@ If GitHub can't give a complete answer, this exits 1 and writes nothing.
     GITHUB_TOKEN=$(gh auth token) python3 scripts/update_upstream.py
     python3 scripts/update_upstream.py --offline   # redraw from data/merged.json
 """
+import hashlib
 import html
 import json
 import os
@@ -133,6 +134,14 @@ def replace_block(text, name, body):
     return out
 
 
+def stamp_images(root, readme, files):
+    """Put a content hash on each image link. Browsers keep these images for 7 days, so a new image needs a new link."""
+    def link(m):
+        content = files.get(m[1]) or (root / m[1]).read_text()
+        return f"{m[1]}?v={hashlib.sha256(content.encode()).hexdigest()[:8]}"
+    return re.sub(r"(docs/assets/[\w-]+\.svg)(?:\?v=\w+)?", link, readme)
+
+
 THEMES = {
     "light": {"text": "#1f2328", "muted": "#59636e", "line": "#d1d9e0", "accent": "#0969da", "ok": "#1a7f37", "band": "#f6f8fa"},
     "dark": {"text": "#f0f6fc", "muted": "#9198a1", "line": "#3d444d", "accent": "#4493f8", "ok": "#3fb950", "band": "#151b23"},
@@ -186,6 +195,7 @@ def build(root, picks, merged):
     files = {"README.md": readme, "data/merged.json": f"[\n{lines}\n]\n"}
     for theme in THEMES:
         files[f"docs/assets/upstream-{theme}.svg"] = svg(picks, theme)
+    files["README.md"] = stamp_images(root, readme, files)
     return files
 
 
