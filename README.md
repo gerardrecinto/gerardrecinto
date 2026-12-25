@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg" />
-  <img src="docs/assets/banner-light.svg" width="100%" alt="Gerard Louis Recinto" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/banner-dark.svg" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/banner-light.svg" width="100%" alt="" />
 </picture>
 
 **Senior DevOps and platform engineer. Founder of [Joltrin](https://joltrinhq.com).**
@@ -14,8 +14,8 @@ I build release pipelines, Kubernetes platforms and the checks that stop a bad c
 Joltrin blocks an AI agent's risky step until the steps before it are recorded, then tells the agent what's missing. It's open source: an MCP server, an Agent2Agent bridge and a Kubernetes admission gate.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/barrier-dark.svg" />
-  <img src="docs/assets/barrier-light.svg" width="640" alt="drop_prod_db is blocked until take_backup and validate_backup are recorded. Then it is allowed." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/barrier-dark.svg" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/barrier-light.svg" width="640" alt="drop_prod_db is blocked until take_backup and validate_backup are recorded. Then it is allowed." />
 </picture>
 
 [Try it in your browser](https://joltrinhq.com/agents/) · [Read the source](https://github.com/SharedCode/joltrin)
@@ -30,8 +30,8 @@ I contribute upstream to make software more reliable, from Kubernetes tooling to
 <!-- upstream-count:end -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/upstream-dark.svg" />
-  <img src="docs/assets/upstream-light.svg" width="560" alt="Seven of my merged pull requests, listed with links below." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/upstream-dark.svg" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/upstream-light.svg" width="560" alt="" />
 </picture>
 
 <!-- upstream-list:start -->
@@ -77,13 +77,13 @@ Qualcomm Impact Award, June 2023.
 Stop the risky step and say what comes first. Let people try it before they trust it. Keep it simple enough to follow in an afternoon.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/release-dark.svg" />
-  <img src="docs/assets/release-light.svg" width="640" alt="Release path: push, build, sign, sync, canary, live. A failed canary rolls back." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/release-dark.svg" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/release-light.svg" width="640" alt="Release path: push, build, sign, sync, canary, live. A failed canary rolls back." />
 </picture>
 
 ## Core skills
 
-<img src="docs/assets/skills.svg" width="420" alt="Go, Python, Kubernetes, Terraform, AWS, Jenkins, GitHub Actions, Prometheus, Grafana, Docker, Linux" />
+<img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/skills.svg" width="420" alt="" />
 
 **Platform:** Kubernetes, EKS, AKS, Terraform, AWS, Argo CD, Helm<br>
 **Delivery:** Jenkins, GitHub Actions, Artifactory, signed images, SBOM and scan gates<br>
@@ -95,11 +95,11 @@ B.S. Mathematics and Computer Science, UC San Diego. AWS Certified Solutions Arc
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/refs/heads/output/activity-dark.svg" />
-  <img src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/refs/heads/output/activity-light.svg" width="100%" alt="One bar per week of GitHub contributions over the last year" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@output/activity-dark.svg" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@output/activity-light.svg" width="100%" alt="" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/refs/heads/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/gerardrecinto/gerardrecinto/refs/heads/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@output/github-snake-dark.svg" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@output/github-snake.svg" width="100%" alt="" />
 </picture>

@@ -1,5 +1,6 @@
 import io
 import json
+import re
 import sys
 import unittest
 import urllib.error
@@ -101,6 +102,13 @@ class Output(unittest.TestCase):
             for image in (draw.banner(c), draw.barrier(c), draw.release(c), draw.activity(c, [0, 3, 90]), draw.activity(c, [0])):
                 ET.fromstring(image)
                 self.assertIn("prefers-reduced-motion", image)
+
+    def test_readme_images_load_from_the_cdn(self):
+        """raw.githubusercontent.com returns 503 on many uncached files, and relative links redirect to it."""
+        links = re.findall(r'src(?:set)?="([^"]+)"', (ROOT / "README.md").read_text())
+        self.assertTrue(links)
+        for link in links:
+            self.assertTrue(link.startswith("https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@"), link)
 
     def test_missing_marker_fails(self):
         with self.assertRaises(up.UpstreamError):
