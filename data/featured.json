@@ -7,19 +7,29 @@
       "detail": "`EqualUnordered` treated `[1, 2]` and `[1, 1]` as equal. The service model and CNI node agent both call it. Counts now have to match."
     },
     {
+      "repo": "apple/swift-nio-ssh", "number": 271, "name": "Apple SwiftNIO SSH",
+      "short": "Send EOF even when the window is used up",
+      "detail": "EOF takes no window space, but it stayed queued when earlier data had used the window up. It now goes out right after that data."
+    },
+    {
+      "repo": "qualcomm/eld", "number": 2773, "name": "Qualcomm eld linker",
+      "short": "Skip empty thread-local sections",
+      "detail": "An empty `.tbss` could move the start of the thread-local segment or inflate its size. Empty sections no longer count."
+    },
+    {
       "repo": "qualcomm/GenieX", "number": 1706, "name": "Qualcomm GenieX",
       "short": "Stop corrupt chunked downloads",
       "detail": "A server that ignored `Range` had the whole file written at every chunk's offset. It now returns an error."
     },
     {
-      "repo": "omni-line/omni-audit", "number": 21, "name": "omni-audit",
-      "short": "Check real versions behind pnpm catalogs",
-      "detail": "The malicious package check couldn't see versions behind pnpm `catalog:` references. It now resolves them first."
-    },
-    {
       "repo": "prometheus/procfs", "number": 884, "name": "Prometheus procfs",
       "short": "Keep the last environment variable",
       "detail": "`Proc.Environ()` dropped the last variable when the file had no trailing NUL."
+    },
+    {
+      "repo": "omni-line/omni-audit", "number": 21, "name": "omni-audit",
+      "short": "Check real versions behind pnpm catalogs",
+      "detail": "The malicious package check couldn't see versions behind pnpm `catalog:` references. It now resolves them first."
     },
     {
       "repo": "sony/stamp", "number": 119, "name": "Sony STAMP",
@@ -30,14 +40,11 @@
       "repo": "microsoft/wil", "number": 681, "name": "Microsoft WIL",
       "short": "Close handles in the documented order",
       "detail": "The folder watcher now closes its directory handle before `CloseThreadpoolIo`, as the Win32 docs require."
-    },
-    {
-      "repo": "apple/swift-nio-ssh", "number": 270, "name": "Apple SwiftNIO SSH",
-      "short": "Import Musl for static Linux builds",
-      "detail": "Certificate date code needs `timespec` and `time_t`, which come from Musl on static Linux targets."
     }
   ],
   "also": [
+    {"repo": "qualcomm/PatchWise", "number": 159, "name": "Qualcomm PatchWise"},
+    {"repo": "apple/swift-nio-ssh", "number": 270, "name": "SwiftNIO SSH on Musl"},
     {"repo": "argoproj/argo-cd", "number": 31329, "name": "Argo CD"},
     {"repo": "runatlantis/atlantis", "number": 6960, "name": "Atlantis"},
     {"repo": "istio/istio.io", "number": 17889, "name": "Istio docs"},

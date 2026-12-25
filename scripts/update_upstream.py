@@ -122,7 +122,7 @@ def count_block(merged, picks):
 def list_block(picks):
     rows = [f"- **[{p['name']} #{p['number']}]({url(p)})**: {p['detail']}" for p in picks["featured"]]
     also = " · ".join(f"[{p['name']}]({url(p)})" for p in picks["also"])
-    return "\n".join(rows) + f"\n\nDocs and cleanup, also merged: {also}"
+    return "\n".join(rows) + f"\n\nSmaller fixes, docs and CI, also merged: {also}"
 
 
 def replace_block(text, name, body):

@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="450" viewBox="0 0 560 450" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="512" viewBox="0 0 560 512" role="img" aria-labelledby="t d">
 <title id="t">Pull requests merged upstream</title>
-<desc id="d">Istio #62986: Count duplicates when comparing lists. Qualcomm GenieX #1706: Stop corrupt chunked downloads. omni-audit #21: Check real versions behind pnpm catalogs. Prometheus procfs #884: Keep the last environment variable. Sony STAMP #119: Return page two of group lists. Microsoft WIL #681: Close handles in the documented order. Apple SwiftNIO SSH #270: Import Musl for static Linux builds.</desc>
+<desc id="d">Istio #62986: Count duplicates when comparing lists. Apple SwiftNIO SSH #271: Send EOF even when the window is used up. Qualcomm eld linker #2773: Skip empty thread-local sections. Qualcomm GenieX #1706: Stop corrupt chunked downloads. Prometheus procfs #884: Keep the last environment variable. omni-audit #21: Check real versions behind pnpm catalogs. Sony STAMP #119: Return page two of group lists. Microsoft WIL #681: Close handles in the documented order.</desc>
 <style>
 .n{font:600 20px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#f0f6fc}
 .s{font:400 18px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#9198a1}
 .k{font:500 17px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#3fb950}
-.b{animation:b 17.5s cubic-bezier(.4,0,.2,1) infinite}
-@keyframes b{0.00%,10.29%{transform:translateY(0px)}14.29%,24.57%{transform:translateY(62px)}28.57%,38.86%{transform:translateY(124px)}42.86%,53.14%{transform:translateY(186px)}57.14%,67.43%{transform:translateY(248px)}71.43%,81.71%{transform:translateY(310px)}85.71%,96.00%{transform:translateY(372px)}100%{transform:translateY(0)}}
+.b{animation:b 20s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes b{0.00%,8.50%{transform:translateY(0px)}12.50%,21.00%{transform:translateY(62px)}25.00%,33.50%{transform:translateY(124px)}37.50%,46.00%{transform:translateY(186px)}50.00%,58.50%{transform:translateY(248px)}62.50%,71.00%{transform:translateY(310px)}75.00%,83.50%{transform:translateY(372px)}87.50%,96.00%{transform:translateY(434px)}100%{transform:translateY(0)}}
 @media (prefers-reduced-motion:reduce){.b{display:none}}
 </style>
 <g class="b"><rect x="0" y="8" width="560" height="62" rx="6" fill="#151b23"/><rect x="0" y="18" width="3" height="42" rx="1.5" fill="#4493f8"/></g>
@@ -14,27 +14,31 @@
 <text class="k" x="542" y="34" text-anchor="end">#62986 merged</text>
 <text class="s" x="18" y="57">Count duplicates when comparing lists</text>
 <path d="M18 70H542" stroke="#3d444d" stroke-opacity=".6"/>
-<text class="n" x="18" y="96">Qualcomm GenieX</text>
-<text class="k" x="542" y="96" text-anchor="end">#1706 merged</text>
-<text class="s" x="18" y="119">Stop corrupt chunked downloads</text>
+<text class="n" x="18" y="96">Apple SwiftNIO SSH</text>
+<text class="k" x="542" y="96" text-anchor="end">#271 merged</text>
+<text class="s" x="18" y="119">Send EOF even when the window is used up</text>
 <path d="M18 132H542" stroke="#3d444d" stroke-opacity=".6"/>
-<text class="n" x="18" y="158">omni-audit</text>
-<text class="k" x="542" y="158" text-anchor="end">#21 merged</text>
-<text class="s" x="18" y="181">Check real versions behind pnpm catalogs</text>
+<text class="n" x="18" y="158">Qualcomm eld linker</text>
+<text class="k" x="542" y="158" text-anchor="end">#2773 merged</text>
+<text class="s" x="18" y="181">Skip empty thread-local sections</text>
 <path d="M18 194H542" stroke="#3d444d" stroke-opacity=".6"/>
-<text class="n" x="18" y="220">Prometheus procfs</text>
-<text class="k" x="542" y="220" text-anchor="end">#884 merged</text>
-<text class="s" x="18" y="243">Keep the last environment variable</text>
+<text class="n" x="18" y="220">Qualcomm GenieX</text>
+<text class="k" x="542" y="220" text-anchor="end">#1706 merged</text>
+<text class="s" x="18" y="243">Stop corrupt chunked downloads</text>
 <path d="M18 256H542" stroke="#3d444d" stroke-opacity=".6"/>
-<text class="n" x="18" y="282">Sony STAMP</text>
-<text class="k" x="542" y="282" text-anchor="end">#119 merged</text>
-<text class="s" x="18" y="305">Return page two of group lists</text>
+<text class="n" x="18" y="282">Prometheus procfs</text>
+<text class="k" x="542" y="282" text-anchor="end">#884 merged</text>
+<text class="s" x="18" y="305">Keep the last environment variable</text>
 <path d="M18 318H542" stroke="#3d444d" stroke-opacity=".6"/>
-<text class="n" x="18" y="344">Microsoft WIL</text>
-<text class="k" x="542" y="344" text-anchor="end">#681 merged</text>
-<text class="s" x="18" y="367">Close handles in the documented order</text>
+<text class="n" x="18" y="344">omni-audit</text>
+<text class="k" x="542" y="344" text-anchor="end">#21 merged</text>
+<text class="s" x="18" y="367">Check real versions behind pnpm catalogs</text>
 <path d="M18 380H542" stroke="#3d444d" stroke-opacity=".6"/>
-<text class="n" x="18" y="406">Apple SwiftNIO SSH</text>
-<text class="k" x="542" y="406" text-anchor="end">#270 merged</text>
-<text class="s" x="18" y="429">Import Musl for static Linux builds</text>
+<text class="n" x="18" y="406">Sony STAMP</text>
+<text class="k" x="542" y="406" text-anchor="end">#119 merged</text>
+<text class="s" x="18" y="429">Return page two of group lists</text>
+<path d="M18 442H542" stroke="#3d444d" stroke-opacity=".6"/>
+<text class="n" x="18" y="468">Microsoft WIL</text>
+<text class="k" x="542" y="468" text-anchor="end">#681 merged</text>
+<text class="s" x="18" y="491">Close handles in the documented order</text>
 </svg>

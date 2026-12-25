@@ -36,14 +36,15 @@ I contribute upstream to make software more reliable, from Kubernetes tooling to
 
 <!-- upstream-list:start -->
 - **[Istio #62986](https://github.com/istio/istio/pull/62986)**: `EqualUnordered` treated `[1, 2]` and `[1, 1]` as equal. The service model and CNI node agent both call it. Counts now have to match.
+- **[Apple SwiftNIO SSH #271](https://github.com/apple/swift-nio-ssh/pull/271)**: EOF takes no window space, but it stayed queued when earlier data had used the window up. It now goes out right after that data.
+- **[Qualcomm eld linker #2773](https://github.com/qualcomm/eld/pull/2773)**: An empty `.tbss` could move the start of the thread-local segment or inflate its size. Empty sections no longer count.
 - **[Qualcomm GenieX #1706](https://github.com/qualcomm/GenieX/pull/1706)**: A server that ignored `Range` had the whole file written at every chunk's offset. It now returns an error.
-- **[omni-audit #21](https://github.com/omni-line/omni-audit/pull/21)**: The malicious package check couldn't see versions behind pnpm `catalog:` references. It now resolves them first.
 - **[Prometheus procfs #884](https://github.com/prometheus/procfs/pull/884)**: `Proc.Environ()` dropped the last variable when the file had no trailing NUL.
+- **[omni-audit #21](https://github.com/omni-line/omni-audit/pull/21)**: The malicious package check couldn't see versions behind pnpm `catalog:` references. It now resolves them first.
 - **[Sony STAMP #119](https://github.com/sony/stamp/pull/119)**: The DynamoDB scan ignored its pagination token, so every page was page one.
 - **[Microsoft WIL #681](https://github.com/microsoft/wil/pull/681)**: The folder watcher now closes its directory handle before `CloseThreadpoolIo`, as the Win32 docs require.
-- **[Apple SwiftNIO SSH #270](https://github.com/apple/swift-nio-ssh/pull/270)**: Certificate date code needs `timespec` and `time_t`, which come from Musl on static Linux targets.
 
-Docs and cleanup, also merged: [Argo CD](https://github.com/argoproj/argo-cd/pull/31329) · [Atlantis](https://github.com/runatlantis/atlantis/pull/6960) · [Istio docs](https://github.com/istio/istio.io/pull/17889) · [Helm](https://github.com/helm/helm/pull/32730) · [Kustomize](https://github.com/kubernetes-sigs/kustomize/pull/6314) · [Terraform AWS provider](https://github.com/hashicorp/terraform-provider-aws/pull/50289) · [Apple container](https://github.com/apple/container/pull/2639)
+Smaller fixes, docs and CI, also merged: [Qualcomm PatchWise](https://github.com/qualcomm/PatchWise/pull/159) · [SwiftNIO SSH on Musl](https://github.com/apple/swift-nio-ssh/pull/270) · [Argo CD](https://github.com/argoproj/argo-cd/pull/31329) · [Atlantis](https://github.com/runatlantis/atlantis/pull/6960) · [Istio docs](https://github.com/istio/istio.io/pull/17889) · [Helm](https://github.com/helm/helm/pull/32730) · [Kustomize](https://github.com/kubernetes-sigs/kustomize/pull/6314) · [Terraform AWS provider](https://github.com/hashicorp/terraform-provider-aws/pull/50289) · [Apple container](https://github.com/apple/container/pull/2639)
 <!-- upstream-list:end -->
 
 <sub>Counts refresh daily from the GitHub API. My own repos and Joltrin's are left out. Qualcomm's public repos are included.</sub>
