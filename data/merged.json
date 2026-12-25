@@ -1,6 +1,7 @@
 [
   {"repo": "apple/container", "number": 2639, "merged": "2026-12-15"},
   {"repo": "apple/swift-nio-ssh", "number": 270, "merged": "2026-12-15"},
+  {"repo": "apple/swift-nio-ssh", "number": 271, "merged": "2026-12-24"},
   {"repo": "argoproj/argo-cd", "number": 30026, "merged": "2026-10-06"},
   {"repo": "argoproj/argo-cd", "number": 30027, "merged": "2026-10-06"},
   {"repo": "argoproj/argo-cd", "number": 31329, "merged": "2026-12-02"},
@@ -18,6 +19,7 @@
   {"repo": "microsoft/wil", "number": 682, "merged": "2026-12-02"},
   {"repo": "omni-line/omni-audit", "number": 21, "merged": "2026-12-12"},
   {"repo": "prometheus/procfs", "number": 884, "merged": "2026-10-19"},
+  {"repo": "qualcomm/eld", "number": 2773, "merged": "2026-12-24"},
   {"repo": "qualcomm/GenieX", "number": 1518, "merged": "2026-10-08"},
   {"repo": "qualcomm/GenieX", "number": 1706, "merged": "2026-12-15"},
   {"repo": "qualcomm/GenieX", "number": 1707, "merged": "2026-12-07"},

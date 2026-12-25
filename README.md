@@ -26,7 +26,7 @@ I founded it with Gerardo Recinto, who wrote the storage engine. I built the int
 
 I contribute upstream to make software more reliable, from Kubernetes tooling to developer SDKs.
 <!-- upstream-count:start -->
-**[31 merged PRs across 23 external repositories](https://github.com/search?type=pullrequests&q=author%3Agerardrecinto+is%3Apr+is%3Amerged+-user%3Agerardrecinto+-user%3ASharedCode).**
+**[33 merged PRs across 24 external repositories](https://github.com/search?type=pullrequests&q=author%3Agerardrecinto+is%3Apr+is%3Amerged+-user%3Agerardrecinto+-user%3ASharedCode).**
 <!-- upstream-count:end -->
 
 <picture>
