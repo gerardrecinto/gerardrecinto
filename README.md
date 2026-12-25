@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/banner-dark.svg" />
-  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/banner-light.svg" width="100%" alt="" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/banner-dark.svg?v=dd400e19" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/banner-light.svg?v=1902e8d1" width="100%" alt="" />
 </picture>
 
 **Senior DevOps and platform engineer. Founder of [Joltrin](https://joltrinhq.com).**
@@ -14,8 +14,8 @@ I build release pipelines, Kubernetes platforms and the checks that stop a bad c
 Joltrin blocks an AI agent's risky step until the steps before it are recorded, then tells the agent what's missing. It's open source: an MCP server, an Agent2Agent bridge and a Kubernetes admission gate.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/barrier-dark.svg" />
-  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/barrier-light.svg" width="640" alt="drop_prod_db is blocked until take_backup and validate_backup are recorded. Then it is allowed." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/barrier-dark.svg?v=f136b2c0" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/barrier-light.svg?v=d996af35" width="640" alt="drop_prod_db is blocked until take_backup and validate_backup are recorded. Then it is allowed." />
 </picture>
 
 [Try it in your browser](https://joltrinhq.com/agents/) · [Read the source](https://github.com/SharedCode/joltrin)
@@ -30,8 +30,8 @@ I contribute upstream to make software more reliable, from Kubernetes tooling to
 <!-- upstream-count:end -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/upstream-dark.svg" />
-  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/upstream-light.svg" width="560" alt="" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/upstream-dark.svg?v=626d521b" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/upstream-light.svg?v=6ee6fc70" width="560" alt="" />
 </picture>
 
 <!-- upstream-list:start -->
@@ -78,13 +78,13 @@ Qualcomm Impact Award, June 2023.
 Stop the risky step and say what comes first. Let people try it before they trust it. Keep it simple enough to follow in an afternoon.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/release-dark.svg" />
-  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/release-light.svg" width="640" alt="Release path: push, build, sign, sync, canary, live. A failed canary rolls back." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/release-dark.svg?v=c8818127" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/release-light.svg?v=74885b0f" width="640" alt="Release path: push, build, sign, sync, canary, live. A failed canary rolls back." />
 </picture>
 
 ## Core skills
 
-<img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/skills.svg" width="420" alt="" />
+<img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/skills.svg?v=c2051457" width="420" alt="" />
 
 **Platform:** Kubernetes, EKS, AKS, Terraform, AWS, Argo CD, Helm<br>
 **Delivery:** Jenkins, GitHub Actions, Artifactory, signed images, SBOM and scan gates<br>

@@ -50,3 +50,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -s -m "refreshed merged upstream PRs"
           git push
+      # jsDelivr keeps a branch file for 12 hours. Purge any copy that no longer matches the repo.
+      - name: Clear old images from the CDN
+        run: |
+          path=gh/$GITHUB_REPOSITORY@main
+          for f in docs/assets/*.svg; do
+            for try in 1 2 3 4 5; do
+              curl -sf --max-time 20 "https://cdn.jsdelivr.net/$path/$f" | cmp -s - "$f" && continue 2
+              curl -s --max-time 20 -o /dev/null "https://purge.jsdelivr.net/$path/$f" || true
+              sleep 5
+            done
+            echo "::warning::$f is still old on the CDN. It clears by itself within 12 hours."
+          done
