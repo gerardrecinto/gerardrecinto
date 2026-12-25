@@ -20,7 +20,7 @@ Joltrin blocks an AI agent's risky step until the steps before it are recorded, 
 
 [Try it in your browser](https://joltrinhq.com/agents/) · [Read the source](https://github.com/SharedCode/joltrin)
 
-Gerardo Recinto and I are its founders. He started the storage engine in 2015. I started Joltrin on top of it in July 2026, gave it the name and built the integrations.
+I started Joltrin in July 2026, gave it the name and built the integrations. My co-founder, Gerardo Recinto, started the storage engine under it in 2015.
 
 ## Merged upstream
 
