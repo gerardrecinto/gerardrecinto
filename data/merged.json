@@ -2,6 +2,7 @@
   {"repo": "apple/container", "number": 2639, "merged": "2026-12-15"},
   {"repo": "apple/swift-nio-ssh", "number": 270, "merged": "2026-12-15"},
   {"repo": "apple/swift-nio-ssh", "number": 271, "merged": "2026-12-24"},
+  {"repo": "apple/swift-nio-ssh", "number": 272, "merged": "2026-12-25"},
   {"repo": "argoproj/argo-cd", "number": 30026, "merged": "2026-10-06"},
   {"repo": "argoproj/argo-cd", "number": 30027, "merged": "2026-10-06"},
   {"repo": "argoproj/argo-cd", "number": 31329, "merged": "2026-12-02"},

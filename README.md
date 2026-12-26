@@ -26,7 +26,7 @@ I started Joltrin in July 2026, gave it the name and built the integrations. My 
 
 I contribute upstream to make software more reliable, from Kubernetes tooling to developer SDKs.
 <!-- upstream-count:start -->
-**[33 merged PRs across 24 external repositories](https://github.com/search?type=pullrequests&q=author%3Agerardrecinto+is%3Apr+is%3Amerged+-user%3Agerardrecinto+-user%3ASharedCode).**
+**[34 merged PRs across 24 external repositories](https://github.com/search?type=pullrequests&q=author%3Agerardrecinto+is%3Apr+is%3Amerged+-user%3Agerardrecinto+-user%3ASharedCode).**
 <!-- upstream-count:end -->
 
 <picture>
