@@ -53,6 +53,9 @@ Smaller fixes, docs and CI, also merged: [Qualcomm PatchWise](https://github.com
 
 | Project | What it does |
 |---|---|
+| [embedded-networking-lab](https://gerardrecinto.github.io/embedded-networking-lab/) | C and C++ network library and a small Linux driver, with 12 network faults you can reproduce |
+| [ai-accelerator-firmware-library](https://gerardrecinto.github.io/ai-accelerator-firmware-library/) | Simulated accelerator SDK: C firmware on QEMU with a C++ host layer |
+| [build-board](https://gerardrecinto.github.io/build-board/) | CI gates for SDKs built from many modules, including the two above |
 | [signed-release](https://gerardrecinto.github.io/signed-release/) | C++ and Python pipeline that signs its output and proves a tampered copy is rejected |
 | [stig-image-factory](https://gerardrecinto.github.io/stig-image-factory/) | Builds a hardened AlmaLinux 9 image and keeps the before and after scans |
 | [meshdoctor](https://gerardrecinto.github.io/meshdoctor/) | Finds the Istio and Kubernetes manifest mistakes that become 503s |
