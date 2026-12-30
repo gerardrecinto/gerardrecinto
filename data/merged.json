@@ -10,6 +10,7 @@
   {"repo": "DSACMS/MedicareClaimsPricerSource", "number": 6, "merged": "2026-12-14"},
   {"repo": "FreeRTOS/FreeRTOS", "number": 1451, "merged": "2026-12-28"},
   {"repo": "gcovr/gcovr", "number": 1356, "merged": "2026-12-28"},
+  {"repo": "gcovr/gcovr", "number": 1358, "merged": "2026-12-29"},
   {"repo": "hashicorp/terraform-provider-aws", "number": 50289, "merged": "2026-10-06"},
   {"repo": "helm/helm", "number": 32729, "merged": "2026-10-18"},
   {"repo": "helm/helm", "number": 32730, "merged": "2026-10-18"},
@@ -34,6 +35,7 @@
   {"repo": "qualcomm/qcom-reusable-workflows", "number": 101, "merged": "2026-12-22"},
   {"repo": "qualcomm/repo-policy-action", "number": 43, "merged": "2026-12-14"},
   {"repo": "roystondwork-dev/diskdiet", "number": 54, "merged": "2026-12-14"},
+  {"repo": "rubocop/rubocop", "number": 16780, "merged": "2026-12-29"},
   {"repo": "runatlantis/atlantis", "number": 6960, "merged": "2026-12-03"},
   {"repo": "sony/stamp", "number": 119, "merged": "2026-12-18"}
 ]
