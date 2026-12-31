@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Refresh the merged upstream numbers, list and animation from GitHub.
 
-data/featured.json is hand picked and never written here.
+data/featured.json is hand picked and never written here. Its "auto" slots are filled
+with the newest merged code fixes in repositories with 1,000+ stars.
 data/merged.json, the README blocks and the SVGs are generated.
 If GitHub can't give a complete answer, this exits 1 and writes nothing.
 
@@ -23,9 +24,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 AUTHOR = "gerardrecinto"
 API = "https://api.github.com/graphql"
+BIG, SHORT = 1000, 46  # stars that count as a big project, longest line that fits the animation
 SEARCH = """query($q:String!,$after:String){search(query:$q,type:ISSUE,first:50,after:$after){
 issueCount pageInfo{hasNextPage endCursor}
-nodes{... on PullRequest{number merged mergedAt repository{nameWithOwner isPrivate owner{login}}}}}}"""
+nodes{... on PullRequest{number title merged mergedAt
+repository{nameWithOwner isPrivate stargazerCount owner{login}}}}}}"""
 LOOKUP = """query($owner:String!,$name:String!,$number:Int!){
 repository(owner:$owner,name:$name){pullRequest(number:$number){merged}}}"""
 
@@ -75,14 +78,15 @@ def fetch_merged(exclude, query=graphql, token=""):
             repo = pr["repository"]
             if not pr["merged"] or repo["isPrivate"] or repo["owner"]["login"] in exclude:
                 raise UpstreamError(f"search returned a PR it should not: {repo['nameWithOwner']}#{pr['number']}")
-            found[(repo["nameWithOwner"], pr["number"])] = pr["mergedAt"][:10]
+            found[(repo["nameWithOwner"], pr["number"])] = {"merged": pr["mergedAt"][:10], "title": pr["title"],
+                                                           "big": repo["stargazerCount"] >= BIG}
         if not page["pageInfo"]["hasNextPage"]:
             break
         after = page["pageInfo"]["endCursor"]
     if not found or seen != total:
         raise UpstreamError(f"search was incomplete: got {seen} of {total}")
-    return [{"repo": r, "number": n, "merged": d}
-            for (r, n), d in sorted(found.items(), key=lambda i: (i[0][0].lower(), i[0][1]))]
+    return [{"repo": r, "number": n, **info}
+            for (r, n), info in sorted(found.items(), key=lambda i: (i[0][0].lower(), i[0][1]))]
 
 
 def confirm_missing(old, new, query=graphql, token=""):
@@ -103,6 +107,25 @@ def check_picks(picks, merged):
     for pick in picks["featured"] + picks["also"]:
         if (pick["repo"], pick["number"]) not in have:
             raise UpstreamError(f"{pick['repo']}#{pick['number']} is in featured.json but is not a merged PR")
+
+
+def auto_picks(picks, merged):
+    """Fill the free slots: newest code fix per big repository that isn't already listed."""
+    taken = {p["repo"] for p in picks["featured"] + picks["also"]}
+    out = []
+    for pr in sorted(merged, key=lambda p: p["merged"], reverse=True):
+        if len(out) == picks.get("auto", 0):
+            break
+        title = re.sub(r"^(\[[^\]]*\]\s*|\w+(\([^)]*\))?!?:\s*)+", "", pr.get("title", "")).replace("`", "")
+        if not pr.get("big") or pr["repo"] in taken or re.search(r"(?i)\b(docs?|readme|typo|bump|ci)\b", pr.get("title", "")):
+            continue
+        taken.add(pr["repo"])
+        title = title[:1].upper() + title[1:]
+        short = title if len(title) <= SHORT else title[:SHORT - 1].rsplit(" ", 1)[0] + "…"
+        out.append({"repo": pr["repo"], "number": pr["number"], "name": pr["repo"].split("/")[1],
+                    "short": short, "detail": title + ".",
+                    **picks.get("text", {}).get(f"{pr['repo']}#{pr['number']}", {})})
+    return out
 
 
 def url(pick):
@@ -171,10 +194,13 @@ def svg(picks, theme):
         f".k{{font:500 17px {font};fill:{c['ok']}}}",
         f".b{{animation:b {cycle:g}s cubic-bezier(.4,0,.2,1) infinite}}",
         f"@keyframes b{{{''.join(frames)}}}",
+        f".h{{transform-origin:18px 0;animation:h {HOLD:g}s linear infinite}}",
+        f"@keyframes h{{0%{{transform:scaleX(0)}}{100 * (step - 4) / step:.0f}%,100%{{transform:scaleX(1)}}}}",
         "@media (prefers-reduced-motion:reduce){.b{display:none}}",
         "</style>",
         f'<g class="b"><rect x="0" y="{TOP}" width="{WIDTH}" height="{ROW}" rx="6" fill="{c["band"]}"/>'
-        f'<rect x="0" y="{TOP + 10}" width="3" height="{ROW - 20}" rx="1.5" fill="{c["accent"]}"/></g>',
+        f'<rect x="0" y="{TOP + 10}" width="3" height="{ROW - 20}" rx="1.5" fill="{c["accent"]}"/>'
+        f'<rect class="h" x="18" y="{TOP + ROW - 3}" width="{WIDTH - 36}" height="2" rx="1" fill="{c["accent"]}"/></g>',
     ]
     for i, p in enumerate(rows):
         y = TOP + i * ROW
@@ -188,6 +214,7 @@ def svg(picks, theme):
 
 def build(root, picks, merged):
     """Return {path: content} for every generated file."""
+    picks = {**picks, "featured": picks["featured"] + auto_picks(picks, merged)}
     readme = (root / "README.md").read_text()
     readme = replace_block(readme, "upstream-count", count_block(merged, picks))
     readme = replace_block(readme, "upstream-list", list_block(picks))

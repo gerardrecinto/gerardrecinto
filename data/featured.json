@@ -1,56 +1,129 @@
 {
-  "exclude_owners": ["gerardrecinto", "SharedCode"],
+  "exclude_owners": [
+    "gerardrecinto",
+    "SharedCode"
+  ],
   "featured": [
     {
-      "repo": "istio/istio", "number": 62986, "name": "Istio",
+      "repo": "istio/istio",
+      "number": 62986,
+      "name": "Istio",
       "short": "Count duplicates when comparing lists",
       "detail": "`EqualUnordered` treated `[1, 2]` and `[1, 1]` as equal. The service model and CNI node agent both call it. Counts now have to match."
     },
     {
-      "repo": "apple/swift-nio-ssh", "number": 271, "name": "Apple SwiftNIO SSH",
+      "repo": "FreeRTOS/FreeRTOS",
+      "number": 1451,
+      "name": "FreeRTOS",
+      "short": "Build release zips from the tag",
+      "detail": "The V11.3.2 kernel zip had the files of `main`, because a branch had the same name as the tag. The release script now fetches the tag."
+    },
+    {
+      "repo": "apple/swift-nio-ssh",
+      "number": 271,
+      "name": "Apple SwiftNIO SSH",
       "short": "Send EOF even when the window is used up",
       "detail": "EOF takes no window space, but it stayed queued when earlier data had used the window up. It now goes out right after that data."
     },
     {
-      "repo": "qualcomm/eld", "number": 2773, "name": "Qualcomm eld linker",
-      "short": "Skip empty thread-local sections",
-      "detail": "An empty `.tbss` could move the start of the thread-local segment or inflate its size. Empty sections no longer count."
+      "repo": "qualcomm/eld",
+      "number": 2840,
+      "name": "Qualcomm eld linker",
+      "short": "Fix x86-64 debug info for removed sections",
+      "detail": "On x86-64, debug references to removed sections pointed at the end of the image. They now get the default tombstone values."
     },
     {
-      "repo": "qualcomm/GenieX", "number": 1706, "name": "Qualcomm GenieX",
+      "repo": "qualcomm/GenieX",
+      "number": 1706,
+      "name": "Qualcomm GenieX",
       "short": "Stop corrupt chunked downloads",
       "detail": "A server that ignored `Range` had the whole file written at every chunk's offset. It now returns an error."
     },
     {
-      "repo": "prometheus/procfs", "number": 884, "name": "Prometheus procfs",
+      "repo": "prometheus/procfs",
+      "number": 884,
+      "name": "Prometheus procfs",
       "short": "Keep the last environment variable",
       "detail": "`Proc.Environ()` dropped the last variable when the file had no trailing NUL."
     },
     {
-      "repo": "omni-line/omni-audit", "number": 21, "name": "omni-audit",
-      "short": "Check real versions behind pnpm catalogs",
-      "detail": "The malicious package check couldn't see versions behind pnpm `catalog:` references. It now resolves them first."
-    },
-    {
-      "repo": "sony/stamp", "number": 119, "name": "Sony STAMP",
-      "short": "Return page two of group lists",
-      "detail": "The DynamoDB scan ignored its pagination token, so every page was page one."
-    },
-    {
-      "repo": "microsoft/wil", "number": 681, "name": "Microsoft WIL",
+      "repo": "microsoft/wil",
+      "number": 681,
+      "name": "Microsoft WIL",
       "short": "Close handles in the documented order",
       "detail": "The folder watcher now closes its directory handle before `CloseThreadpoolIo`, as the Win32 docs require."
     }
   ],
   "also": [
-    {"repo": "qualcomm/PatchWise", "number": 159, "name": "Qualcomm PatchWise"},
-    {"repo": "apple/swift-nio-ssh", "number": 270, "name": "SwiftNIO SSH on Musl"},
-    {"repo": "argoproj/argo-cd", "number": 31329, "name": "Argo CD"},
-    {"repo": "runatlantis/atlantis", "number": 6960, "name": "Atlantis"},
-    {"repo": "istio/istio.io", "number": 17889, "name": "Istio docs"},
-    {"repo": "helm/helm", "number": 32730, "name": "Helm"},
-    {"repo": "kubernetes-sigs/kustomize", "number": 6314, "name": "Kustomize"},
-    {"repo": "hashicorp/terraform-provider-aws", "number": 50289, "name": "Terraform AWS provider"},
-    {"repo": "apple/container", "number": 2639, "name": "Apple container"}
-  ]
+    {
+      "repo": "sony/stamp",
+      "number": 119,
+      "name": "Sony STAMP"
+    },
+    {
+      "repo": "omni-line/omni-audit",
+      "number": 21,
+      "name": "omni-audit"
+    },
+    {
+      "repo": "Azure/kubelogin",
+      "number": 850,
+      "name": "Azure kubelogin"
+    },
+    {
+      "repo": "qualcomm/PatchWise",
+      "number": 159,
+      "name": "Qualcomm PatchWise"
+    },
+    {
+      "repo": "apple/swift-nio-ssh",
+      "number": 270,
+      "name": "SwiftNIO SSH on Musl"
+    },
+    {
+      "repo": "argoproj/argo-cd",
+      "number": 31329,
+      "name": "Argo CD"
+    },
+    {
+      "repo": "runatlantis/atlantis",
+      "number": 6960,
+      "name": "Atlantis"
+    },
+    {
+      "repo": "istio/istio.io",
+      "number": 17889,
+      "name": "Istio docs"
+    },
+    {
+      "repo": "helm/helm",
+      "number": 32730,
+      "name": "Helm"
+    },
+    {
+      "repo": "kubernetes-sigs/kustomize",
+      "number": 6314,
+      "name": "Kustomize"
+    },
+    {
+      "repo": "hashicorp/terraform-provider-aws",
+      "number": 50289,
+      "name": "Terraform AWS provider"
+    },
+    {
+      "repo": "apple/container",
+      "number": 2639,
+      "name": "Apple container"
+    }
+  ],
+  "auto": 2,
+  "text": {
+    "gcovr/gcovr#1358": {
+      "short": "Stop a crash in the LLVM coverage reader"
+    },
+    "rubocop/rubocop#16780": {
+      "name": "RuboCop",
+      "short": "Stop an autocorrect that broke working code"
+    }
+  }
 }

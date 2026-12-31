@@ -17,8 +17,8 @@ MERGED = json.loads((ROOT / "data/merged.json").read_text())
 
 
 def node(repo, number, merged=True, private=False):
-    return {"number": number, "merged": merged, "mergedAt": "2026-12-01T00:00:00Z",
-            "repository": {"nameWithOwner": repo, "isPrivate": private, "owner": {"login": repo.split("/")[0]}}}
+    return {"number": number, "merged": merged, "mergedAt": "2026-12-01T00:00:00Z", "title": "t",
+            "repository": {"nameWithOwner": repo, "isPrivate": private, "stargazerCount": 5, "owner": {"login": repo.split("/")[0]}}}
 
 
 def pages(*groups, total=None):
@@ -77,6 +77,16 @@ class Retry(unittest.TestCase):
 
 
 class Output(unittest.TestCase):
+    def test_free_slots_take_newest_big_code_fix(self):
+        def pr(repo, day, title, big=True):
+            return {"repo": repo, "number": day, "merged": f"2026-12-{day:02d}", "title": title, "big": big}
+        picks = {"auto": 2, "featured": [{"repo": "p/inned"}], "also": []}
+        got = up.auto_picks(picks, [pr("a/a", 1, "fix: keep `x`"), pr("b/b", 2, "docs: typo"), pr("c/c", 3, "small", False),
+                                    pr("p/inned", 4, "no"), pr("d/d", 5, "[Fix #1] Fix " + "long " * 20)])
+        self.assertEqual([p["repo"] for p in got], ["d/d", "a/a"])
+        self.assertEqual(got[1]["short"], "Keep x")
+        self.assertLessEqual(len(got[0]["short"]), up.SHORT)
+
     def test_picks_must_be_merged(self):
         up.check_picks(PICKS, MERGED)
         with self.assertRaises(up.UpstreamError):
@@ -90,7 +100,7 @@ class Output(unittest.TestCase):
         for theme in up.THEMES:
             image = up.svg(PICKS, theme)
             ET.fromstring(image)
-            self.assertLess(len(image), 6000)
+            self.assertLess(len(image), 8000)
             self.assertIn("prefers-reduced-motion", image)
         for p in PICKS["featured"]:
             self.assertLessEqual(len(p["short"]), 46)

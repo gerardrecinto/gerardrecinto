@@ -1,44 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="512" viewBox="0 0 560 512" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="574" viewBox="0 0 560 574" role="img" aria-labelledby="t d">
 <title id="t">Pull requests merged upstream</title>
-<desc id="d">Istio #62986: Count duplicates when comparing lists. Apple SwiftNIO SSH #271: Send EOF even when the window is used up. Qualcomm eld linker #2773: Skip empty thread-local sections. Qualcomm GenieX #1706: Stop corrupt chunked downloads. Prometheus procfs #884: Keep the last environment variable. omni-audit #21: Check real versions behind pnpm catalogs. Sony STAMP #119: Return page two of group lists. Microsoft WIL #681: Close handles in the documented order.</desc>
+<desc id="d">Istio #62986: Count duplicates when comparing lists. FreeRTOS #1451: Build release zips from the tag. Apple SwiftNIO SSH #271: Send EOF even when the window is used up. Qualcomm eld linker #2840: Fix x86-64 debug info for removed sections. Qualcomm GenieX #1706: Stop corrupt chunked downloads. Prometheus procfs #884: Keep the last environment variable. Microsoft WIL #681: Close handles in the documented order. gcovr #1358: Stop a crash in the LLVM coverage reader. RuboCop #16780: Stop an autocorrect that broke working code.</desc>
 <style>
 .n{font:600 20px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328}
 .s{font:400 18px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#59636e}
 .k{font:500 17px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1a7f37}
-.b{animation:b 20s cubic-bezier(.4,0,.2,1) infinite}
-@keyframes b{0.00%,8.50%{transform:translateY(0px)}12.50%,21.00%{transform:translateY(62px)}25.00%,33.50%{transform:translateY(124px)}37.50%,46.00%{transform:translateY(186px)}50.00%,58.50%{transform:translateY(248px)}62.50%,71.00%{transform:translateY(310px)}75.00%,83.50%{transform:translateY(372px)}87.50%,96.00%{transform:translateY(434px)}100%{transform:translateY(0)}}
+.b{animation:b 22.5s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes b{0.00%,7.11%{transform:translateY(0px)}11.11%,18.22%{transform:translateY(62px)}22.22%,29.33%{transform:translateY(124px)}33.33%,40.44%{transform:translateY(186px)}44.44%,51.56%{transform:translateY(248px)}55.56%,62.67%{transform:translateY(310px)}66.67%,73.78%{transform:translateY(372px)}77.78%,84.89%{transform:translateY(434px)}88.89%,96.00%{transform:translateY(496px)}100%{transform:translateY(0)}}
+.h{transform-origin:18px 0;animation:h 2.5s linear infinite}
+@keyframes h{0%{transform:scaleX(0)}64%,100%{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){.b{display:none}}
 </style>
-<g class="b"><rect x="0" y="8" width="560" height="62" rx="6" fill="#f6f8fa"/><rect x="0" y="18" width="3" height="42" rx="1.5" fill="#0969da"/></g>
+<g class="b"><rect x="0" y="8" width="560" height="62" rx="6" fill="#f6f8fa"/><rect x="0" y="18" width="3" height="42" rx="1.5" fill="#0969da"/><rect class="h" x="18" y="67" width="524" height="2" rx="1" fill="#0969da"/></g>
 <text class="n" x="18" y="34">Istio</text>
 <text class="k" x="542" y="34" text-anchor="end">#62986 merged</text>
 <text class="s" x="18" y="57">Count duplicates when comparing lists</text>
 <path d="M18 70H542" stroke="#d1d9e0" stroke-opacity=".6"/>
-<text class="n" x="18" y="96">Apple SwiftNIO SSH</text>
-<text class="k" x="542" y="96" text-anchor="end">#271 merged</text>
-<text class="s" x="18" y="119">Send EOF even when the window is used up</text>
+<text class="n" x="18" y="96">FreeRTOS</text>
+<text class="k" x="542" y="96" text-anchor="end">#1451 merged</text>
+<text class="s" x="18" y="119">Build release zips from the tag</text>
 <path d="M18 132H542" stroke="#d1d9e0" stroke-opacity=".6"/>
-<text class="n" x="18" y="158">Qualcomm eld linker</text>
-<text class="k" x="542" y="158" text-anchor="end">#2773 merged</text>
-<text class="s" x="18" y="181">Skip empty thread-local sections</text>
+<text class="n" x="18" y="158">Apple SwiftNIO SSH</text>
+<text class="k" x="542" y="158" text-anchor="end">#271 merged</text>
+<text class="s" x="18" y="181">Send EOF even when the window is used up</text>
 <path d="M18 194H542" stroke="#d1d9e0" stroke-opacity=".6"/>
-<text class="n" x="18" y="220">Qualcomm GenieX</text>
-<text class="k" x="542" y="220" text-anchor="end">#1706 merged</text>
-<text class="s" x="18" y="243">Stop corrupt chunked downloads</text>
+<text class="n" x="18" y="220">Qualcomm eld linker</text>
+<text class="k" x="542" y="220" text-anchor="end">#2840 merged</text>
+<text class="s" x="18" y="243">Fix x86-64 debug info for removed sections</text>
 <path d="M18 256H542" stroke="#d1d9e0" stroke-opacity=".6"/>
-<text class="n" x="18" y="282">Prometheus procfs</text>
-<text class="k" x="542" y="282" text-anchor="end">#884 merged</text>
-<text class="s" x="18" y="305">Keep the last environment variable</text>
+<text class="n" x="18" y="282">Qualcomm GenieX</text>
+<text class="k" x="542" y="282" text-anchor="end">#1706 merged</text>
+<text class="s" x="18" y="305">Stop corrupt chunked downloads</text>
 <path d="M18 318H542" stroke="#d1d9e0" stroke-opacity=".6"/>
-<text class="n" x="18" y="344">omni-audit</text>
-<text class="k" x="542" y="344" text-anchor="end">#21 merged</text>
-<text class="s" x="18" y="367">Check real versions behind pnpm catalogs</text>
+<text class="n" x="18" y="344">Prometheus procfs</text>
+<text class="k" x="542" y="344" text-anchor="end">#884 merged</text>
+<text class="s" x="18" y="367">Keep the last environment variable</text>
 <path d="M18 380H542" stroke="#d1d9e0" stroke-opacity=".6"/>
-<text class="n" x="18" y="406">Sony STAMP</text>
-<text class="k" x="542" y="406" text-anchor="end">#119 merged</text>
-<text class="s" x="18" y="429">Return page two of group lists</text>
+<text class="n" x="18" y="406">Microsoft WIL</text>
+<text class="k" x="542" y="406" text-anchor="end">#681 merged</text>
+<text class="s" x="18" y="429">Close handles in the documented order</text>
 <path d="M18 442H542" stroke="#d1d9e0" stroke-opacity=".6"/>
-<text class="n" x="18" y="468">Microsoft WIL</text>
-<text class="k" x="542" y="468" text-anchor="end">#681 merged</text>
-<text class="s" x="18" y="491">Close handles in the documented order</text>
+<text class="n" x="18" y="468">gcovr</text>
+<text class="k" x="542" y="468" text-anchor="end">#1358 merged</text>
+<text class="s" x="18" y="491">Stop a crash in the LLVM coverage reader</text>
+<path d="M18 504H542" stroke="#d1d9e0" stroke-opacity=".6"/>
+<text class="n" x="18" y="530">RuboCop</text>
+<text class="k" x="542" y="530" text-anchor="end">#16780 merged</text>
+<text class="s" x="18" y="553">Stop an autocorrect that broke working code</text>
 </svg>
