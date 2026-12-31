@@ -70,7 +70,7 @@ More: [proofgate](https://gerardrecinto.github.io/proofgate/) · [pbm-platform-l
 
 Senior Engineer, DevOps and Platform Engineering. I ran AWS infrastructure and production reliability for Qualcomm Device Cloud, AI Hub and public AI APIs.
 
-- **CI build:** 6h 59m to about 15 minutes, by moving Git LFS to Artifactory. The Python migration used multiprocessing to rewrite commits and multithreading to move the LFS binaries.
+- **CI build:** 6h 59m to about 15 minutes, by moving Git LFS to Artifactory. The Python migration used multiprocessing to migrate the git commits and multithreading to move the LFS binaries.
 - **Releases:** 2+ hours to about 5 minutes, with health gates and automated rollback.
 - **Jenkins:** a shared library that 44 of 53 repositories chose to adopt.
 - **Storage:** crash logs move to Glacier Deep Archive after 30 days. Our AWS technical account manager estimated the savings at about $26M a year at scale.
