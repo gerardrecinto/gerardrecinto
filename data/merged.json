@@ -26,6 +26,7 @@
   {"repo": "omni-line/omni-audit", "number": 21, "merged": "2026-12-12", "title": "npm: keep pnpm catalog references versionless", "big": false},
   {"repo": "openimis/openimis-be-insuree_py", "number": 183, "merged": "2026-12-28", "title": "fix chfid AttributeError in insuree and family error handlers", "big": false},
   {"repo": "prometheus/procfs", "number": 884, "merged": "2026-10-19", "title": "fix: Preserve the final environment entry without a trailing NUL", "big": false},
+  {"repo": "pymodbus-dev/pymodbus", "number": 3308, "merged": "2027-01-01", "title": "Do not reconnect from a replaced reconnect task after close().", "big": true},
   {"repo": "qualcomm/eld", "number": 2773, "merged": "2026-12-24", "title": "Ignore empty .tbss in PT_TLS size", "big": false},
   {"repo": "qualcomm/eld", "number": 2840, "merged": "2026-12-30", "title": "Use the default tombstone values on x86-64", "big": false},
   {"repo": "qualcomm/GenieX", "number": 1518, "merged": "2026-10-08", "title": "fix(android): propagate apply_chat_template failures as exception", "big": true},

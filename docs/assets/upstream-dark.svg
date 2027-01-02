@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="574" viewBox="0 0 560 574" role="img" aria-labelledby="t d">
 <title id="t">Pull requests merged upstream</title>
-<desc id="d">Istio #62986: Count duplicates when comparing lists. FreeRTOS #1451: Build release zips from the tag. Apple SwiftNIO SSH #271: Send EOF even when the window is used up. Qualcomm eld linker #2840: Fix x86-64 debug info for removed sections. Qualcomm GenieX #1706: Stop corrupt chunked downloads. Prometheus procfs #884: Keep the last environment variable. Microsoft WIL #681: Close handles in the documented order. gcovr #1358: Stop a crash in the LLVM coverage reader. RuboCop #16780: Stop an autocorrect that broke working code.</desc>
+<desc id="d">Istio #62986: Count duplicates when comparing lists. FreeRTOS #1451: Build release zips from the tag. Apple SwiftNIO SSH #271: Send EOF even when the window is used up. Qualcomm eld linker #2840: Fix x86-64 debug info for removed sections. Qualcomm GenieX #1706: Stop corrupt chunked downloads. Prometheus procfs #884: Keep the last environment variable. Microsoft WIL #681: Close handles in the documented order. pymodbus #3308: Do not reconnect from a replaced reconnect…. gcovr #1358: Stop a crash in the LLVM coverage reader.</desc>
 <style>
 .n{font:600 20px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#f0f6fc}
 .s{font:400 18px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#9198a1}
@@ -40,11 +40,11 @@
 <text class="k" x="542" y="406" text-anchor="end">#681 merged</text>
 <text class="s" x="18" y="429">Close handles in the documented order</text>
 <path d="M18 442H542" stroke="#3d444d" stroke-opacity=".6"/>
-<text class="n" x="18" y="468">gcovr</text>
-<text class="k" x="542" y="468" text-anchor="end">#1358 merged</text>
-<text class="s" x="18" y="491">Stop a crash in the LLVM coverage reader</text>
+<text class="n" x="18" y="468">pymodbus</text>
+<text class="k" x="542" y="468" text-anchor="end">#3308 merged</text>
+<text class="s" x="18" y="491">Do not reconnect from a replaced reconnect…</text>
 <path d="M18 504H542" stroke="#3d444d" stroke-opacity=".6"/>
-<text class="n" x="18" y="530">RuboCop</text>
-<text class="k" x="542" y="530" text-anchor="end">#16780 merged</text>
-<text class="s" x="18" y="553">Stop an autocorrect that broke working code</text>
+<text class="n" x="18" y="530">gcovr</text>
+<text class="k" x="542" y="530" text-anchor="end">#1358 merged</text>
+<text class="s" x="18" y="553">Stop a crash in the LLVM coverage reader</text>
 </svg>

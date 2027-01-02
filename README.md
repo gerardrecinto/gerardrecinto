@@ -26,12 +26,12 @@ I started Joltrin in July 2026, gave it the name and built the integrations. Ger
 
 I contribute upstream to make software more reliable, from Kubernetes tooling to developer SDKs.
 <!-- upstream-count:start -->
-**[42 merged PRs across 30 external repositories](https://github.com/search?type=pullrequests&q=author%3Agerardrecinto+is%3Apr+is%3Amerged+-user%3Agerardrecinto+-user%3ASharedCode).**
+**[43 merged PRs across 31 external repositories](https://github.com/search?type=pullrequests&q=author%3Agerardrecinto+is%3Apr+is%3Amerged+-user%3Agerardrecinto+-user%3ASharedCode).**
 <!-- upstream-count:end -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/upstream-dark.svg?v=0f27f209" />
-  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/upstream-light.svg?v=bbef5e68" width="560" alt="" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/upstream-dark.svg?v=2c981428" />
+  <img src="https://cdn.jsdelivr.net/gh/gerardrecinto/gerardrecinto@main/docs/assets/upstream-light.svg?v=5477354d" width="560" alt="" />
 </picture>
 
 <!-- upstream-list:start -->
@@ -42,8 +42,8 @@ I contribute upstream to make software more reliable, from Kubernetes tooling to
 - **[Qualcomm GenieX #1706](https://github.com/qualcomm/GenieX/pull/1706)**: A server that ignored `Range` had the whole file written at every chunk's offset. It now returns an error.
 - **[Prometheus procfs #884](https://github.com/prometheus/procfs/pull/884)**: `Proc.Environ()` dropped the last variable when the file had no trailing NUL.
 - **[Microsoft WIL #681](https://github.com/microsoft/wil/pull/681)**: The folder watcher now closes its directory handle before `CloseThreadpoolIo`, as the Win32 docs require.
+- **[pymodbus #3308](https://github.com/pymodbus-dev/pymodbus/pull/3308)**: Do not reconnect from a replaced reconnect task after close()..
 - **[gcovr #1358](https://github.com/gcovr/gcovr/pull/1358)**: Fix crash of the LLVM reader when excluding unreachable branches.
-- **[RuboCop #16780](https://github.com/rubocop/rubocop/pull/16780)**: Fix an incorrect autocorrect for Style/FormatString with a percent array argument.
 
 Smaller fixes, docs and CI, also merged: [Sony STAMP](https://github.com/sony/stamp/pull/119) · [omni-audit](https://github.com/omni-line/omni-audit/pull/21) · [Azure kubelogin](https://github.com/Azure/kubelogin/pull/850) · [Qualcomm PatchWise](https://github.com/qualcomm/PatchWise/pull/159) · [SwiftNIO SSH on Musl](https://github.com/apple/swift-nio-ssh/pull/270) · [Argo CD](https://github.com/argoproj/argo-cd/pull/31329) · [Atlantis](https://github.com/runatlantis/atlantis/pull/6960) · [Istio docs](https://github.com/istio/istio.io/pull/17889) · [Helm](https://github.com/helm/helm/pull/32730) · [Kustomize](https://github.com/kubernetes-sigs/kustomize/pull/6314) · [Terraform AWS provider](https://github.com/hashicorp/terraform-provider-aws/pull/50289) · [Apple container](https://github.com/apple/container/pull/2639)
 <!-- upstream-list:end -->
